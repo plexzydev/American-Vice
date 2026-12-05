@@ -1,0 +1,31 @@
+{
+  "_comment": "Proporciones del esqueleto base (metros, personaje ~1.78 m mirando a -Y, pose A). Se mezcla sobre DEFAULT_SKELETON de av_common.py. Cambiar aca regenera SK_AV_Base y todas las animaciones procedurales.",
+  "ankle_height": 0.085,
+  "foot_length": 0.135,
+  "ball_height": 0.025,
+  "ball_length": 0.065,
+  "calf_length": 0.43,
+  "thigh_length": 0.445,
+  "hip_half_width": 0.095,
+  "knee_forward": 0.012,
+  "pelvis_length": 0.065,
+  "spine_lengths": [0.07, 0.07, 0.08, 0.085, 0.095],
+  "neck_lengths": [0.05, 0.05],
+  "head_length": 0.21,
+  "clavicle_start": [0.025, -0.015, -0.04],
+  "shoulder_half_width": 0.175,
+  "shoulder_drop": -0.02,
+  "upperarm_length": 0.29,
+  "lowerarm_length": 0.26,
+  "hand_length": 0.085,
+  "arm_down_angle_deg": 45.0,
+  "finger_spread": [-0.032, -0.012, 0.008, 0.026],
+  "finger_lengths": {
+    "index": [0.045, 0.028, 0.022],
+    "middle": [0.048, 0.031, 0.024],
+    "ring": [0.045, 0.029, 0.022],
+    "pinky": [0.036, 0.022, 0.019],
+    "thumb": [0.04, 0.032, 0.027]
+  },
+  "proxy_mesh_radius_scale": 0.22
+}

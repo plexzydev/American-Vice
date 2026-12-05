@@ -1,0 +1,40 @@
+# Unreal - archivos generados
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Contenido de plantilla de Epic (Mannequin, mapas de ejemplo): NO se sube a un repo publico.
+# La licencia de Unreal no permite redistribuirlo suelto y el juego usa solo contenido propio en /Game/AV.
+# Se restaura copiando D:\Epic Games\UE_5.8\Templates\TemplateResources\High\<pack>\Content si hiciera falta.
+Content/Characters/
+Content/LevelPrototyping/
+Content/ThirdPerson/
+Content/Variant_*/
+Content/Input/
+Content/Collections/
+Content/Developers/
+Content/__ExternalActors__/ThirdPerson/
+Content/__ExternalActors__/Variant_*/
+Content/__ExternalObjects__/ThirdPerson/
+Content/__ExternalObjects__/Variant_*/
+
+# Claude Code: ajustes locales y memoria de sesion
+.claude/settings.local.json
+.claude/worktrees/
+
+# Python
+__pycache__/
+*.pyc
+
+# Plugins: solo ignorar lo generado
+Plugins/**/Binaries/
+Plugins/**/Intermediate/

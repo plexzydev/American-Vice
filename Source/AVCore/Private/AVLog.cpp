@@ -1,0 +1,21 @@
+// American Vice - definicion de categorias de log. Propiedad: arquitecto.
+
+#include "AVLog.h"
+
+DEFINE_LOG_CATEGORY(LogAVCore);
+DEFINE_LOG_CATEGORY(LogAVVehicles);
+DEFINE_LOG_CATEGORY(LogAVTires);
+DEFINE_LOG_CATEGORY(LogAVVehicleDynamics);
+DEFINE_LOG_CATEGORY(LogAVVehicleNet);
+DEFINE_LOG_CATEGORY(LogAVDamage);
+DEFINE_LOG_CATEGORY(LogAVBreakables);
+DEFINE_LOG_CATEGORY(LogAVRagdoll);
+DEFINE_LOG_CATEGORY(LogAVImpactReaction);
+DEFINE_LOG_CATEGORY(LogAVRagdollRecovery);
+DEFINE_LOG_CATEGORY(LogAVAnimation);
+DEFINE_LOG_CATEGORY(LogAVTraversal);
+DEFINE_LOG_CATEGORY(LogAVVehicleInteraction);
+DEFINE_LOG_CATEGORY(LogAVAnimCatalog);
+DEFINE_LOG_CATEGORY(LogAVBot);
+DEFINE_LOG_CATEGORY(LogAVCommandServer);
+DEFINE_LOG_CATEGORY(LogAVTests);

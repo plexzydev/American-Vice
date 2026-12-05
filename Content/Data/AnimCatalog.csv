@@ -1,0 +1,498 @@
+Name,Category,Scene,Description,Status,SourceFile,Asset,PoseSearchDatabase,bLooping,bRootMotion,bMirrorable,Priority,Notes
+A_Loco_Idle,Locomotion,Locomocion a pie (Motion Matching),"Idle de pie neutral, respiracion suave",Pending,Art/Export/Animations/Locomotion/A_Loco_Idle.fbx,,Standing,True,True,False,1,P10 base
+A_Loco_Idle_Var1,Locomotion,Locomocion a pie (Motion Matching),Idle variacion: cambia el peso de pierna,Pending,Art/Export/Animations/Locomotion/A_Loco_Idle_Var1.fbx,,Standing,True,True,True,2,
+A_Loco_Idle_Var2,Locomotion,Locomocion a pie (Motion Matching),Idle variacion: mira alrededor,Pending,Art/Export/Animations/Locomotion/A_Loco_Idle_Var2.fbx,,Standing,True,True,False,3,
+A_Loco_Walk_Fwd,Locomotion,Locomocion a pie (Motion Matching),Walk ciclo direccion Fwd (strafe sin girar el torso),Pending,Art/Export/Animations/Locomotion/A_Loco_Walk_Fwd.fbx,,Standing,True,True,False,1,
+A_Loco_Walk_Bwd,Locomotion,Locomocion a pie (Motion Matching),Walk ciclo direccion Bwd (strafe sin girar el torso),Pending,Art/Export/Animations/Locomotion/A_Loco_Walk_Bwd.fbx,,Standing,True,True,False,1,
+A_Loco_Walk_Left,Locomotion,Locomocion a pie (Motion Matching),Walk ciclo direccion Left (strafe sin girar el torso),Pending,Art/Export/Animations/Locomotion/A_Loco_Walk_Left.fbx,,Standing,True,True,True,1,
+A_Loco_Walk_Right,Locomotion,Locomocion a pie (Motion Matching),Walk ciclo direccion Right (strafe sin girar el torso),Pending,Art/Export/Animations/Locomotion/A_Loco_Walk_Right.fbx,,Standing,True,True,True,1,
+A_Loco_Walk_FwdLeft45,Locomotion,Locomocion a pie (Motion Matching),Walk ciclo direccion FwdLeft45 (strafe sin girar el torso),Pending,Art/Export/Animations/Locomotion/A_Loco_Walk_FwdLeft45.fbx,,Standing,True,True,True,2,
+A_Loco_Walk_FwdRight45,Locomotion,Locomocion a pie (Motion Matching),Walk ciclo direccion FwdRight45 (strafe sin girar el torso),Pending,Art/Export/Animations/Locomotion/A_Loco_Walk_FwdRight45.fbx,,Standing,True,True,True,2,
+A_Loco_Walk_BwdLeft45,Locomotion,Locomocion a pie (Motion Matching),Walk ciclo direccion BwdLeft45 (strafe sin girar el torso),Pending,Art/Export/Animations/Locomotion/A_Loco_Walk_BwdLeft45.fbx,,Standing,True,True,True,2,
+A_Loco_Walk_BwdRight45,Locomotion,Locomocion a pie (Motion Matching),Walk ciclo direccion BwdRight45 (strafe sin girar el torso),Pending,Art/Export/Animations/Locomotion/A_Loco_Walk_BwdRight45.fbx,,Standing,True,True,True,2,
+A_Loco_Walk_Start_Fwd,Locomotion,Locomocion a pie (Motion Matching),Arranque desde idle a Walk hacia Fwd,Pending,Art/Export/Animations/Locomotion/A_Loco_Walk_Start_Fwd.fbx,,Standing,False,True,False,1,
+A_Loco_Walk_Start_Left90,Locomotion,Locomocion a pie (Motion Matching),Arranque desde idle a Walk hacia Left90,Pending,Art/Export/Animations/Locomotion/A_Loco_Walk_Start_Left90.fbx,,Standing,False,True,True,2,
+A_Loco_Walk_Start_Right90,Locomotion,Locomocion a pie (Motion Matching),Arranque desde idle a Walk hacia Right90,Pending,Art/Export/Animations/Locomotion/A_Loco_Walk_Start_Right90.fbx,,Standing,False,True,True,2,
+A_Loco_Walk_Start_Left180,Locomotion,Locomocion a pie (Motion Matching),Arranque desde idle a Walk hacia Left180,Pending,Art/Export/Animations/Locomotion/A_Loco_Walk_Start_Left180.fbx,,Standing,False,True,True,2,
+A_Loco_Walk_Start_Right180,Locomotion,Locomocion a pie (Motion Matching),Arranque desde idle a Walk hacia Right180,Pending,Art/Export/Animations/Locomotion/A_Loco_Walk_Start_Right180.fbx,,Standing,False,True,True,2,
+A_Loco_Walk_Stop_LFoot,Locomotion,Locomocion a pie (Motion Matching),Frenado de Walk a idle apoyando LFoot,Pending,Art/Export/Animations/Locomotion/A_Loco_Walk_Stop_LFoot.fbx,,Standing,False,True,True,1,
+A_Loco_Walk_Stop_RFoot,Locomotion,Locomocion a pie (Motion Matching),Frenado de Walk a idle apoyando RFoot,Pending,Art/Export/Animations/Locomotion/A_Loco_Walk_Stop_RFoot.fbx,,Standing,False,True,True,1,
+A_Loco_Walk_Pivot_Left180,Locomotion,Locomocion a pie (Motion Matching),Pivote 180 grados en Walk girando a la Left,Pending,Art/Export/Animations/Locomotion/A_Loco_Walk_Pivot_Left180.fbx,,Standing,False,True,True,2,
+A_Loco_Walk_Turn_Left90,Locomotion,Locomocion a pie (Motion Matching),Curva cerrada 90 grados en Walk hacia Left,Pending,Art/Export/Animations/Locomotion/A_Loco_Walk_Turn_Left90.fbx,,Standing,False,True,True,2,
+A_Loco_Walk_Pivot_Right180,Locomotion,Locomocion a pie (Motion Matching),Pivote 180 grados en Walk girando a la Right,Pending,Art/Export/Animations/Locomotion/A_Loco_Walk_Pivot_Right180.fbx,,Standing,False,True,True,2,
+A_Loco_Walk_Turn_Right90,Locomotion,Locomocion a pie (Motion Matching),Curva cerrada 90 grados en Walk hacia Right,Pending,Art/Export/Animations/Locomotion/A_Loco_Walk_Turn_Right90.fbx,,Standing,False,True,True,2,
+A_Loco_Jog_Fwd,Locomotion,Locomocion a pie (Motion Matching),Jog ciclo direccion Fwd (strafe sin girar el torso),Pending,Art/Export/Animations/Locomotion/A_Loco_Jog_Fwd.fbx,,Standing,True,True,False,1,
+A_Loco_Jog_Bwd,Locomotion,Locomocion a pie (Motion Matching),Jog ciclo direccion Bwd (strafe sin girar el torso),Pending,Art/Export/Animations/Locomotion/A_Loco_Jog_Bwd.fbx,,Standing,True,True,False,1,
+A_Loco_Jog_Left,Locomotion,Locomocion a pie (Motion Matching),Jog ciclo direccion Left (strafe sin girar el torso),Pending,Art/Export/Animations/Locomotion/A_Loco_Jog_Left.fbx,,Standing,True,True,True,1,
+A_Loco_Jog_Right,Locomotion,Locomocion a pie (Motion Matching),Jog ciclo direccion Right (strafe sin girar el torso),Pending,Art/Export/Animations/Locomotion/A_Loco_Jog_Right.fbx,,Standing,True,True,True,1,
+A_Loco_Jog_FwdLeft45,Locomotion,Locomocion a pie (Motion Matching),Jog ciclo direccion FwdLeft45 (strafe sin girar el torso),Pending,Art/Export/Animations/Locomotion/A_Loco_Jog_FwdLeft45.fbx,,Standing,True,True,True,2,
+A_Loco_Jog_FwdRight45,Locomotion,Locomocion a pie (Motion Matching),Jog ciclo direccion FwdRight45 (strafe sin girar el torso),Pending,Art/Export/Animations/Locomotion/A_Loco_Jog_FwdRight45.fbx,,Standing,True,True,True,2,
+A_Loco_Jog_BwdLeft45,Locomotion,Locomocion a pie (Motion Matching),Jog ciclo direccion BwdLeft45 (strafe sin girar el torso),Pending,Art/Export/Animations/Locomotion/A_Loco_Jog_BwdLeft45.fbx,,Standing,True,True,True,2,
+A_Loco_Jog_BwdRight45,Locomotion,Locomocion a pie (Motion Matching),Jog ciclo direccion BwdRight45 (strafe sin girar el torso),Pending,Art/Export/Animations/Locomotion/A_Loco_Jog_BwdRight45.fbx,,Standing,True,True,True,2,
+A_Loco_Jog_Start_Fwd,Locomotion,Locomocion a pie (Motion Matching),Arranque desde idle a Jog hacia Fwd,Pending,Art/Export/Animations/Locomotion/A_Loco_Jog_Start_Fwd.fbx,,Standing,False,True,False,1,
+A_Loco_Jog_Start_Left90,Locomotion,Locomocion a pie (Motion Matching),Arranque desde idle a Jog hacia Left90,Pending,Art/Export/Animations/Locomotion/A_Loco_Jog_Start_Left90.fbx,,Standing,False,True,True,2,
+A_Loco_Jog_Start_Right90,Locomotion,Locomocion a pie (Motion Matching),Arranque desde idle a Jog hacia Right90,Pending,Art/Export/Animations/Locomotion/A_Loco_Jog_Start_Right90.fbx,,Standing,False,True,True,2,
+A_Loco_Jog_Start_Left180,Locomotion,Locomocion a pie (Motion Matching),Arranque desde idle a Jog hacia Left180,Pending,Art/Export/Animations/Locomotion/A_Loco_Jog_Start_Left180.fbx,,Standing,False,True,True,2,
+A_Loco_Jog_Start_Right180,Locomotion,Locomocion a pie (Motion Matching),Arranque desde idle a Jog hacia Right180,Pending,Art/Export/Animations/Locomotion/A_Loco_Jog_Start_Right180.fbx,,Standing,False,True,True,2,
+A_Loco_Jog_Stop_LFoot,Locomotion,Locomocion a pie (Motion Matching),Frenado de Jog a idle apoyando LFoot,Pending,Art/Export/Animations/Locomotion/A_Loco_Jog_Stop_LFoot.fbx,,Standing,False,True,True,1,
+A_Loco_Jog_Stop_RFoot,Locomotion,Locomocion a pie (Motion Matching),Frenado de Jog a idle apoyando RFoot,Pending,Art/Export/Animations/Locomotion/A_Loco_Jog_Stop_RFoot.fbx,,Standing,False,True,True,1,
+A_Loco_Jog_Pivot_Left180,Locomotion,Locomocion a pie (Motion Matching),Pivote 180 grados en Jog girando a la Left,Pending,Art/Export/Animations/Locomotion/A_Loco_Jog_Pivot_Left180.fbx,,Standing,False,True,True,2,
+A_Loco_Jog_Turn_Left90,Locomotion,Locomocion a pie (Motion Matching),Curva cerrada 90 grados en Jog hacia Left,Pending,Art/Export/Animations/Locomotion/A_Loco_Jog_Turn_Left90.fbx,,Standing,False,True,True,2,
+A_Loco_Jog_Pivot_Right180,Locomotion,Locomocion a pie (Motion Matching),Pivote 180 grados en Jog girando a la Right,Pending,Art/Export/Animations/Locomotion/A_Loco_Jog_Pivot_Right180.fbx,,Standing,False,True,True,2,
+A_Loco_Jog_Turn_Right90,Locomotion,Locomocion a pie (Motion Matching),Curva cerrada 90 grados en Jog hacia Right,Pending,Art/Export/Animations/Locomotion/A_Loco_Jog_Turn_Right90.fbx,,Standing,False,True,True,2,
+A_Loco_TurnInPlace_Left90,Locomotion,Locomocion a pie (Motion Matching),Giro en el lugar Left90,Pending,Art/Export/Animations/Locomotion/A_Loco_TurnInPlace_Left90.fbx,,Standing,False,True,True,1,
+A_Loco_TurnInPlace_Right90,Locomotion,Locomocion a pie (Motion Matching),Giro en el lugar Right90,Pending,Art/Export/Animations/Locomotion/A_Loco_TurnInPlace_Right90.fbx,,Standing,False,True,True,1,
+A_Loco_TurnInPlace_Left180,Locomotion,Locomocion a pie (Motion Matching),Giro en el lugar Left180,Pending,Art/Export/Animations/Locomotion/A_Loco_TurnInPlace_Left180.fbx,,Standing,False,True,True,1,
+A_Loco_TurnInPlace_Right180,Locomotion,Locomocion a pie (Motion Matching),Giro en el lugar Right180,Pending,Art/Export/Animations/Locomotion/A_Loco_TurnInPlace_Right180.fbx,,Standing,False,True,True,1,
+A_Loco_Stairs_Up_Walk,Locomotion,Locomocion a pie (Motion Matching),Subir escaleras caminando,Pending,Art/Export/Animations/Locomotion/A_Loco_Stairs_Up_Walk.fbx,,Standing,True,True,True,2,
+A_Loco_Stairs_Down_Walk,Locomotion,Locomocion a pie (Motion Matching),Bajar escaleras caminando,Pending,Art/Export/Animations/Locomotion/A_Loco_Stairs_Down_Walk.fbx,,Standing,True,True,True,2,
+A_Loco_Slope_Up_Jog,Locomotion,Locomocion a pie (Motion Matching),Trotar subiendo pendiente pronunciada,Pending,Art/Export/Animations/Locomotion/A_Loco_Slope_Up_Jog.fbx,,Standing,True,True,True,3,
+A_Loco_Sprint_Fwd,Locomotion,Sprint (Motion Matching),Ciclo de sprint,Pending,Art/Export/Animations/Locomotion/A_Loco_Sprint_Fwd.fbx,,Sprinting,True,True,False,1,
+A_Loco_Sprint_Start,Locomotion,Sprint (Motion Matching),Arranque explosivo a sprint,Pending,Art/Export/Animations/Locomotion/A_Loco_Sprint_Start.fbx,,Sprinting,False,True,False,1,
+A_Loco_Sprint_Stop_LFoot,Locomotion,Sprint (Motion Matching),Frenado de sprint derrapando,Pending,Art/Export/Animations/Locomotion/A_Loco_Sprint_Stop_LFoot.fbx,,Sprinting,False,True,True,1,
+A_Loco_Sprint_Turn_Left90,Locomotion,Sprint (Motion Matching),Curva amplia a la izquierda en sprint,Pending,Art/Export/Animations/Locomotion/A_Loco_Sprint_Turn_Left90.fbx,,Sprinting,False,True,True,2,
+A_Loco_Sprint_Turn_Right90,Locomotion,Sprint (Motion Matching),Curva amplia a la derecha en sprint,Pending,Art/Export/Animations/Locomotion/A_Loco_Sprint_Turn_Right90.fbx,,Sprinting,False,True,True,2,
+A_Loco_Sprint_Pivot_180,Locomotion,Sprint (Motion Matching),Pivote 180 en sprint (cambio de direccion brusco en persecucion),Pending,Art/Export/Animations/Locomotion/A_Loco_Sprint_Pivot_180.fbx,,Sprinting,False,True,True,2,
+A_Loco_Sprint_Lean_Left,Locomotion,Sprint (Motion Matching),Sprint inclinado curvando a la izquierda,Pending,Art/Export/Animations/Locomotion/A_Loco_Sprint_Lean_Left.fbx,,Sprinting,True,True,True,2,
+A_Loco_Sprint_Lean_Right,Locomotion,Sprint (Motion Matching),Sprint inclinado curvando a la derecha,Pending,Art/Export/Animations/Locomotion/A_Loco_Sprint_Lean_Right.fbx,,Sprinting,True,True,True,2,
+A_Loco_Crouch_Idle,Locomotion,Agachado (Motion Matching),Idle agachado,Pending,Art/Export/Animations/Locomotion/A_Loco_Crouch_Idle.fbx,,Crouching,True,True,False,1,
+A_Loco_Crouch_Walk_Fwd,Locomotion,Agachado (Motion Matching),Caminar agachado Fwd,Pending,Art/Export/Animations/Locomotion/A_Loco_Crouch_Walk_Fwd.fbx,,Crouching,True,True,False,1,
+A_Loco_Crouch_Walk_Bwd,Locomotion,Agachado (Motion Matching),Caminar agachado Bwd,Pending,Art/Export/Animations/Locomotion/A_Loco_Crouch_Walk_Bwd.fbx,,Crouching,True,True,False,1,
+A_Loco_Crouch_Walk_Left,Locomotion,Agachado (Motion Matching),Caminar agachado Left,Pending,Art/Export/Animations/Locomotion/A_Loco_Crouch_Walk_Left.fbx,,Crouching,True,True,True,1,
+A_Loco_Crouch_Walk_Right,Locomotion,Agachado (Motion Matching),Caminar agachado Right,Pending,Art/Export/Animations/Locomotion/A_Loco_Crouch_Walk_Right.fbx,,Crouching,True,True,True,1,
+A_Loco_Crouch_Start,Locomotion,Agachado (Motion Matching),Arranque agachado,Pending,Art/Export/Animations/Locomotion/A_Loco_Crouch_Start.fbx,,Crouching,False,True,False,2,
+A_Loco_Crouch_Stop,Locomotion,Agachado (Motion Matching),Frenado agachado,Pending,Art/Export/Animations/Locomotion/A_Loco_Crouch_Stop.fbx,,Crouching,False,True,True,2,
+A_Loco_Crouch_TurnInPlace_Left90,Locomotion,Agachado (Motion Matching),Giro en el lugar agachado izquierda,Pending,Art/Export/Animations/Locomotion/A_Loco_Crouch_TurnInPlace_Left90.fbx,,Crouching,False,True,True,2,
+A_Loco_Crouch_TurnInPlace_Right90,Locomotion,Agachado (Motion Matching),Giro en el lugar agachado derecha,Pending,Art/Export/Animations/Locomotion/A_Loco_Crouch_TurnInPlace_Right90.fbx,,Crouching,False,True,True,2,
+A_Loco_Stand_To_Crouch,Locomotion,Agachado (Motion Matching),Transicion de pie a agachado,Pending,Art/Export/Animations/Locomotion/A_Loco_Stand_To_Crouch.fbx,,Crouching,False,True,False,1,
+A_Loco_Crouch_To_Stand,Locomotion,Agachado (Motion Matching),Transicion agachado a de pie,Pending,Art/Export/Animations/Locomotion/A_Loco_Crouch_To_Stand.fbx,,Standing,False,True,False,1,
+A_Loco_Aim_Idle,Locomotion,Apuntando (Motion Matching + capa superior P11),Idle apuntando (piernas; torso lo pone la capa de arma),Pending,Art/Export/Animations/Locomotion/A_Loco_Aim_Idle.fbx,,Aiming,True,True,False,1,
+A_Loco_Aim_Walk_Fwd,Locomotion,Apuntando (Motion Matching + capa superior P11),Walk apuntando strafe Fwd,Pending,Art/Export/Animations/Locomotion/A_Loco_Aim_Walk_Fwd.fbx,,Aiming,True,True,False,1,
+A_Loco_Aim_Walk_Bwd,Locomotion,Apuntando (Motion Matching + capa superior P11),Walk apuntando strafe Bwd,Pending,Art/Export/Animations/Locomotion/A_Loco_Aim_Walk_Bwd.fbx,,Aiming,True,True,False,1,
+A_Loco_Aim_Walk_Left,Locomotion,Apuntando (Motion Matching + capa superior P11),Walk apuntando strafe Left,Pending,Art/Export/Animations/Locomotion/A_Loco_Aim_Walk_Left.fbx,,Aiming,True,True,True,1,
+A_Loco_Aim_Walk_Right,Locomotion,Apuntando (Motion Matching + capa superior P11),Walk apuntando strafe Right,Pending,Art/Export/Animations/Locomotion/A_Loco_Aim_Walk_Right.fbx,,Aiming,True,True,True,1,
+A_Loco_Aim_Jog_Fwd,Locomotion,Apuntando (Motion Matching + capa superior P11),Jog apuntando strafe Fwd,Pending,Art/Export/Animations/Locomotion/A_Loco_Aim_Jog_Fwd.fbx,,Aiming,True,True,False,2,
+A_Loco_Aim_Jog_Bwd,Locomotion,Apuntando (Motion Matching + capa superior P11),Jog apuntando strafe Bwd,Pending,Art/Export/Animations/Locomotion/A_Loco_Aim_Jog_Bwd.fbx,,Aiming,True,True,False,2,
+A_Loco_Aim_Jog_Left,Locomotion,Apuntando (Motion Matching + capa superior P11),Jog apuntando strafe Left,Pending,Art/Export/Animations/Locomotion/A_Loco_Aim_Jog_Left.fbx,,Aiming,True,True,True,2,
+A_Loco_Aim_Jog_Right,Locomotion,Apuntando (Motion Matching + capa superior P11),Jog apuntando strafe Right,Pending,Art/Export/Animations/Locomotion/A_Loco_Aim_Jog_Right.fbx,,Aiming,True,True,True,2,
+A_Loco_Aim_TurnInPlace_Left90,Locomotion,Apuntando (Motion Matching + capa superior P11),Giro de piernas apuntando a la izquierda,Pending,Art/Export/Animations/Locomotion/A_Loco_Aim_TurnInPlace_Left90.fbx,,Aiming,False,True,True,2,
+A_Loco_Aim_TurnInPlace_Right90,Locomotion,Apuntando (Motion Matching + capa superior P11),Giro de piernas apuntando a la derecha,Pending,Art/Export/Animations/Locomotion/A_Loco_Aim_TurnInPlace_Right90.fbx,,Aiming,False,True,True,2,
+A_Loco_Wounded_Idle,Locomotion,"Herido (Motion Matching, WoundedAmount alto)",Idle herido sosteniendo el abdomen,Pending,Art/Export/Animations/Locomotion/A_Loco_Wounded_Idle.fbx,,Wounded,True,True,False,1,
+A_Loco_Wounded_Walk_Fwd,Locomotion,"Herido (Motion Matching, WoundedAmount alto)",Caminar herido rengueando,Pending,Art/Export/Animations/Locomotion/A_Loco_Wounded_Walk_Fwd.fbx,,Wounded,True,True,False,1,
+A_Loco_Wounded_Walk_Start,Locomotion,"Herido (Motion Matching, WoundedAmount alto)",Arranque herido,Pending,Art/Export/Animations/Locomotion/A_Loco_Wounded_Walk_Start.fbx,,Wounded,False,True,False,2,
+A_Loco_Wounded_Walk_Stop,Locomotion,"Herido (Motion Matching, WoundedAmount alto)",Frenado herido,Pending,Art/Export/Animations/Locomotion/A_Loco_Wounded_Walk_Stop.fbx,,Wounded,False,True,False,2,
+A_Loco_Wounded_Turn_Left90,Locomotion,"Herido (Motion Matching, WoundedAmount alto)",Giro herido a la izquierda,Pending,Art/Export/Animations/Locomotion/A_Loco_Wounded_Turn_Left90.fbx,,Wounded,False,True,True,2,
+A_Loco_Wounded_Turn_Right90,Locomotion,"Herido (Motion Matching, WoundedAmount alto)",Giro herido a la derecha,Pending,Art/Export/Animations/Locomotion/A_Loco_Wounded_Turn_Right90.fbx,,Wounded,False,True,True,2,
+A_Loco_Jump_Start_Idle,Locomotion,Salto y caida (Motion Matching InAir),Despegue de salto desde quieto,Pending,Art/Export/Animations/Locomotion/A_Loco_Jump_Start_Idle.fbx,,InAir,False,True,False,1,
+A_Loco_Jump_Start_Run,Locomotion,Salto y caida (Motion Matching InAir),Despegue de salto corriendo,Pending,Art/Export/Animations/Locomotion/A_Loco_Jump_Start_Run.fbx,,InAir,False,True,True,1,
+A_Loco_Jump_Apex,Locomotion,Salto y caida (Motion Matching InAir),Punto alto del salto,Pending,Art/Export/Animations/Locomotion/A_Loco_Jump_Apex.fbx,,InAir,True,True,False,2,
+A_Loco_Fall_Loop,Locomotion,Salto y caida (Motion Matching InAir),Caida libre en loop (brazos buscando equilibrio),Pending,Art/Export/Animations/Locomotion/A_Loco_Fall_Loop.fbx,,InAir,True,True,False,1,
+A_Loco_Land_Light,Locomotion,Salto y caida (Motion Matching InAir),Aterrizaje liviano a idle,Pending,Art/Export/Animations/Locomotion/A_Loco_Land_Light.fbx,,Standing,False,True,False,1,
+A_Loco_Land_Run,Locomotion,Salto y caida (Motion Matching InAir),Aterrizaje corriendo sin frenar,Pending,Art/Export/Animations/Locomotion/A_Loco_Land_Run.fbx,,Standing,False,True,True,1,
+A_Loco_Land_Heavy,Locomotion,Salto y caida (Motion Matching InAir),Aterrizaje pesado con flexion fuerte (altura media),Pending,Art/Export/Animations/Locomotion/A_Loco_Land_Heavy.fbx,,Standing,False,True,False,1,Por encima del umbral pasa a ragdoll (P05)
+A_Loco_Land_Roll,Locomotion,Salto y caida (Motion Matching InAir),Aterrizaje con rol hacia adelante,Pending,Art/Export/Animations/Locomotion/A_Loco_Land_Roll.fbx,,Standing,False,True,True,2,
+A_Loco_Swim_Idle,Locomotion,Agua,Flotar en el lugar (tread water),Pending,Art/Export/Animations/Locomotion/A_Loco_Swim_Idle.fbx,,,True,True,False,3,
+A_Loco_Swim_Fwd,Locomotion,Agua,Nadar hacia adelante (crol),Pending,Art/Export/Animations/Locomotion/A_Loco_Swim_Fwd.fbx,,,True,True,False,3,
+A_Loco_Swim_Sprint,Locomotion,Agua,Nadar rapido,Pending,Art/Export/Animations/Locomotion/A_Loco_Swim_Sprint.fbx,,,True,True,False,3,
+A_Loco_Swim_Dive,Locomotion,Agua,Zambullirse desde el borde,Pending,Art/Export/Animations/Locomotion/A_Loco_Swim_Dive.fbx,,,False,True,False,3,
+A_Loco_Swim_Climb_Out,Locomotion,Agua,Salir del agua a un borde,Pending,Art/Export/Animations/Locomotion/A_Loco_Swim_Climb_Out.fbx,,,False,True,False,3,
+A_Loco_Additive_Breathing,Locomotion,Capas aditivas (P11 UAVAnimLayerConfig),Respiracion aditiva de torso,Pending,Art/Export/Animations/Locomotion/A_Loco_Additive_Breathing.fbx,,,True,False,False,1,P11 BreathingAdditive; exportar como aditiva (base: frame 0)
+A_Loco_Additive_Fatigue,Locomotion,Capas aditivas (P11 UAVAnimLayerConfig),Respiracion agitada por cansancio,Pending,Art/Export/Animations/Locomotion/A_Loco_Additive_Fatigue.fbx,,,True,False,False,1,P11 FatigueAdditive
+A_Loco_Additive_Wounded,Locomotion,Capas aditivas (P11 UAVAnimLayerConfig),Encorvarse por herida (aditiva),Pending,Art/Export/Animations/Locomotion/A_Loco_Additive_Wounded.fbx,,,True,False,False,1,P11 WoundedAdditive
+A_Loco_Additive_Lean_Left,Locomotion,Capas aditivas (P11 UAVAnimLayerConfig),Inclinacion lateral izquierda (aditiva de giro),Pending,Art/Export/Animations/Locomotion/A_Loco_Additive_Lean_Left.fbx,,,False,False,False,2,P10 LeanAngle
+A_Loco_Additive_Lean_Right,Locomotion,Capas aditivas (P11 UAVAnimLayerConfig),Inclinacion lateral derecha (aditiva de giro),Pending,Art/Export/Animations/Locomotion/A_Loco_Additive_Lean_Right.fbx,,,False,False,False,2,P10 LeanAngle
+A_Parkour_Vault_Low,Parkour,Traversal con Motion Warping (P12),Saltar valla/obstaculo bajo apoyando una mano,Pending,Art/Export/Animations/Parkour/A_Parkour_Vault_Low.fbx,,,False,True,True,1,P12 Vault; montaje FullBody; warps TraversalBegin/Middle/Land
+A_Parkour_Vault_Run,Parkour,Traversal con Motion Warping (P12),Vault corriendo sin perder velocidad,Pending,Art/Export/Animations/Parkour/A_Parkour_Vault_Run.fbx,,,False,True,True,2,P12 Vault (variante rapida)
+A_Parkour_Mantle_Low,Parkour,Traversal con Motion Warping (P12),Subir a obstaculo bajo (cadera),Pending,Art/Export/Animations/Parkour/A_Parkour_Mantle_Low.fbx,,,False,True,False,1,P12 MantleLow; warps TraversalBegin/Land
+A_Parkour_Mantle_High,Parkour,Traversal con Motion Warping (P12),Trepar obstaculo alto (pecho/cabeza) con ambos brazos,Pending,Art/Export/Animations/Parkour/A_Parkour_Mantle_High.fbx,,,False,True,False,1,P12 MantleHigh
+A_Parkour_Mantle_High_Run,Parkour,Traversal con Motion Warping (P12),Trepar obstaculo alto corriendo (paso en la pared),Pending,Art/Export/Animations/Parkour/A_Parkour_Mantle_High_Run.fbx,,,False,True,True,2,P12 MantleHigh (variante)
+A_Parkour_DropDown_Low,Parkour,Traversal con Motion Warping (P12),Bajar de un borde bajo,Pending,Art/Export/Animations/Parkour/A_Parkour_DropDown_Low.fbx,,,False,True,True,1,P12 DropDown
+A_Parkour_DropDown_High,Parkour,Traversal con Motion Warping (P12),Descolgarse de un borde alto y soltarse,Pending,Art/Export/Animations/Parkour/A_Parkour_DropDown_High.fbx,,,False,True,False,2,P12 DropDown alto
+A_Parkour_Step_Up,Parkour,Traversal con Motion Warping (P12),Subir escalon alto (30-50 cm) sin parar,Pending,Art/Export/Animations/Parkour/A_Parkour_Step_Up.fbx,,,False,True,True,2,
+A_Parkour_Fence_Climb,Parkour,Traversal con Motion Warping (P12),Trepar reja de alambre y pasar por encima,Pending,Art/Export/Animations/Parkour/A_Parkour_Fence_Climb.fbx,,,False,True,False,2,Persecuciones policia vs criminal
+A_Parkour_Wall_Climb_Over,Parkour,Traversal con Motion Warping (P12),Trepar muro de 2.5 m y pasar al otro lado,Pending,Art/Export/Animations/Parkour/A_Parkour_Wall_Climb_Over.fbx,,,False,True,False,2,
+A_Parkour_Slide_Under,Parkour,Traversal con Motion Warping (P12),Deslizarse por debajo de un obstaculo,Pending,Art/Export/Animations/Parkour/A_Parkour_Slide_Under.fbx,,,False,True,False,3,
+A_Parkour_Jump_Gap,Parkour,Traversal con Motion Warping (P12),Salto largo entre techos,Pending,Art/Export/Animations/Parkour/A_Parkour_Jump_Gap.fbx,,,False,True,True,2,
+A_Parkour_Ledge_Hang_Idle,Parkour,Traversal con Motion Warping (P12),Colgado de un borde,Pending,Art/Export/Animations/Parkour/A_Parkour_Ledge_Hang_Idle.fbx,,,True,False,False,3,
+A_Parkour_Ledge_Shimmy_Left,Parkour,Traversal con Motion Warping (P12),Desplazarse colgado a la izquierda,Pending,Art/Export/Animations/Parkour/A_Parkour_Ledge_Shimmy_Left.fbx,,,True,True,True,3,
+A_Parkour_Ledge_Shimmy_Right,Parkour,Traversal con Motion Warping (P12),Desplazarse colgado a la derecha,Pending,Art/Export/Animations/Parkour/A_Parkour_Ledge_Shimmy_Right.fbx,,,True,True,True,3,
+A_Parkour_Ledge_Climb_Up,Parkour,Traversal con Motion Warping (P12),Subir desde colgado al borde,Pending,Art/Export/Animations/Parkour/A_Parkour_Ledge_Climb_Up.fbx,,,False,True,False,3,
+A_Parkour_Ladder_Enter_Bottom,Parkour,Traversal con Motion Warping (P12),Tomar escalera desde abajo,Pending,Art/Export/Animations/Parkour/A_Parkour_Ladder_Enter_Bottom.fbx,,,False,True,False,2,
+A_Parkour_Ladder_Climb_Up,Parkour,Traversal con Motion Warping (P12),Subir escalera (ciclo),Pending,Art/Export/Animations/Parkour/A_Parkour_Ladder_Climb_Up.fbx,,,True,True,False,2,
+A_Parkour_Ladder_Climb_Down,Parkour,Traversal con Motion Warping (P12),Bajar escalera (ciclo),Pending,Art/Export/Animations/Parkour/A_Parkour_Ladder_Climb_Down.fbx,,,True,True,False,2,
+A_Parkour_Ladder_Exit_Top,Parkour,Traversal con Motion Warping (P12),Salir de la escalera arriba,Pending,Art/Export/Animations/Parkour/A_Parkour_Ladder_Exit_Top.fbx,,,False,True,False,2,
+A_Parkour_Ladder_Slide_Down,Parkour,Traversal con Motion Warping (P12),Deslizarse por la escalera,Pending,Art/Export/Animations/Parkour/A_Parkour_Ladder_Slide_Down.fbx,,,False,True,False,3,
+A_Veh_Std_OpenDoor_Left,Vehicle,Entrar/salir de auto estandar (Compact),Abrir puerta del conductor/pasajero - lado Left,Pending,Art/Export/Animations/Vehicle/A_Veh_Std_OpenDoor_Left.fbx,,,False,True,True,1,P13 FAVVehicleEntryAnims.OpenDoor; montaje FullBody; warps VehicleDoor/VehicleSeat
+A_Veh_Std_Enter_Left,Vehicle,Entrar/salir de auto estandar (Compact),Entrar y sentarse (cierra puerta al final) - lado Left,Pending,Art/Export/Animations/Vehicle/A_Veh_Std_Enter_Left.fbx,,,False,True,True,1,P13 FAVVehicleEntryAnims.Enter; montaje FullBody; warps VehicleDoor/VehicleSeat
+A_Veh_Std_Exit_Left,Vehicle,Entrar/salir de auto estandar (Compact),Bajar del vehiculo detenido - lado Left,Pending,Art/Export/Animations/Vehicle/A_Veh_Std_Exit_Left.fbx,,,False,True,True,1,P13 FAVVehicleEntryAnims.Exit; montaje FullBody; warps VehicleDoor/VehicleSeat
+A_Veh_Std_JackDriver_Left,Vehicle,Entrar/salir de auto estandar (Compact),Abrir puerta y sacar al conductor a la fuerza - lado Left,Pending,Art/Export/Animations/Vehicle/A_Veh_Std_JackDriver_Left.fbx,,,False,True,True,1,P13 FAVVehicleEntryAnims.JackDriver; montaje FullBody; warps VehicleDoor/VehicleSeat
+A_Veh_Std_BeingJacked_Left,Vehicle,Entrar/salir de auto estandar (Compact),Ser sacado del asiento por otro (victima) - lado Left,Pending,Art/Export/Animations/Vehicle/A_Veh_Std_BeingJacked_Left.fbx,,,False,False,True,1,P13 FAVVehicleEntryAnims.BeingJacked; montaje FullBody; warps VehicleDoor/VehicleSeat
+A_Veh_Std_JumpOut_Left,Vehicle,Entrar/salir de auto estandar (Compact),Tirarse del vehiculo en movimiento (antes del ragdoll) - lado Left,Pending,Art/Export/Animations/Vehicle/A_Veh_Std_JumpOut_Left.fbx,,,False,True,True,2,P13 FAVVehicleEntryAnims.JumpOut; montaje FullBody; warps VehicleDoor/VehicleSeat
+A_Veh_Std_OpenDoor_Right,Vehicle,Entrar/salir de auto estandar (Compact),Abrir puerta del conductor/pasajero - lado Right,Pending,Art/Export/Animations/Vehicle/A_Veh_Std_OpenDoor_Right.fbx,,,False,True,True,1,P13 FAVVehicleEntryAnims.OpenDoor; montaje FullBody; warps VehicleDoor/VehicleSeat; puede generarse espejando Left
+A_Veh_Std_Enter_Right,Vehicle,Entrar/salir de auto estandar (Compact),Entrar y sentarse (cierra puerta al final) - lado Right,Pending,Art/Export/Animations/Vehicle/A_Veh_Std_Enter_Right.fbx,,,False,True,True,1,P13 FAVVehicleEntryAnims.Enter; montaje FullBody; warps VehicleDoor/VehicleSeat; puede generarse espejando Left
+A_Veh_Std_Exit_Right,Vehicle,Entrar/salir de auto estandar (Compact),Bajar del vehiculo detenido - lado Right,Pending,Art/Export/Animations/Vehicle/A_Veh_Std_Exit_Right.fbx,,,False,True,True,1,P13 FAVVehicleEntryAnims.Exit; montaje FullBody; warps VehicleDoor/VehicleSeat; puede generarse espejando Left
+A_Veh_Std_JackDriver_Right,Vehicle,Entrar/salir de auto estandar (Compact),Abrir puerta y sacar al conductor a la fuerza - lado Right,Pending,Art/Export/Animations/Vehicle/A_Veh_Std_JackDriver_Right.fbx,,,False,True,True,1,P13 FAVVehicleEntryAnims.JackDriver; montaje FullBody; warps VehicleDoor/VehicleSeat; puede generarse espejando Left
+A_Veh_Std_BeingJacked_Right,Vehicle,Entrar/salir de auto estandar (Compact),Ser sacado del asiento por otro (victima) - lado Right,Pending,Art/Export/Animations/Vehicle/A_Veh_Std_BeingJacked_Right.fbx,,,False,False,True,1,P13 FAVVehicleEntryAnims.BeingJacked; montaje FullBody; warps VehicleDoor/VehicleSeat; puede generarse espejando Left
+A_Veh_Std_JumpOut_Right,Vehicle,Entrar/salir de auto estandar (Compact),Tirarse del vehiculo en movimiento (antes del ragdoll) - lado Right,Pending,Art/Export/Animations/Vehicle/A_Veh_Std_JumpOut_Right.fbx,,,False,True,True,2,P13 FAVVehicleEntryAnims.JumpOut; montaje FullBody; warps VehicleDoor/VehicleSeat; puede generarse espejando Left
+A_Veh_Low_OpenDoor_Left,Vehicle,Entrar/salir de auto bajo (Sports/Muscle),Abrir puerta del conductor/pasajero - lado Left,Pending,Art/Export/Animations/Vehicle/A_Veh_Low_OpenDoor_Left.fbx,,,False,True,True,1,P13 FAVVehicleEntryAnims.OpenDoor; montaje FullBody; warps VehicleDoor/VehicleSeat
+A_Veh_Low_Enter_Left,Vehicle,Entrar/salir de auto bajo (Sports/Muscle),Entrar y sentarse (cierra puerta al final) - lado Left,Pending,Art/Export/Animations/Vehicle/A_Veh_Low_Enter_Left.fbx,,,False,True,True,1,P13 FAVVehicleEntryAnims.Enter; montaje FullBody; warps VehicleDoor/VehicleSeat
+A_Veh_Low_Exit_Left,Vehicle,Entrar/salir de auto bajo (Sports/Muscle),Bajar del vehiculo detenido - lado Left,Pending,Art/Export/Animations/Vehicle/A_Veh_Low_Exit_Left.fbx,,,False,True,True,1,P13 FAVVehicleEntryAnims.Exit; montaje FullBody; warps VehicleDoor/VehicleSeat
+A_Veh_Low_JackDriver_Left,Vehicle,Entrar/salir de auto bajo (Sports/Muscle),Abrir puerta y sacar al conductor a la fuerza - lado Left,Pending,Art/Export/Animations/Vehicle/A_Veh_Low_JackDriver_Left.fbx,,,False,True,True,1,P13 FAVVehicleEntryAnims.JackDriver; montaje FullBody; warps VehicleDoor/VehicleSeat
+A_Veh_Low_BeingJacked_Left,Vehicle,Entrar/salir de auto bajo (Sports/Muscle),Ser sacado del asiento por otro (victima) - lado Left,Pending,Art/Export/Animations/Vehicle/A_Veh_Low_BeingJacked_Left.fbx,,,False,False,True,1,P13 FAVVehicleEntryAnims.BeingJacked; montaje FullBody; warps VehicleDoor/VehicleSeat
+A_Veh_Low_JumpOut_Left,Vehicle,Entrar/salir de auto bajo (Sports/Muscle),Tirarse del vehiculo en movimiento (antes del ragdoll) - lado Left,Pending,Art/Export/Animations/Vehicle/A_Veh_Low_JumpOut_Left.fbx,,,False,True,True,2,P13 FAVVehicleEntryAnims.JumpOut; montaje FullBody; warps VehicleDoor/VehicleSeat
+A_Veh_Low_OpenDoor_Right,Vehicle,Entrar/salir de auto bajo (Sports/Muscle),Abrir puerta del conductor/pasajero - lado Right,Pending,Art/Export/Animations/Vehicle/A_Veh_Low_OpenDoor_Right.fbx,,,False,True,True,2,P13 FAVVehicleEntryAnims.OpenDoor; montaje FullBody; warps VehicleDoor/VehicleSeat; puede generarse espejando Left
+A_Veh_Low_Enter_Right,Vehicle,Entrar/salir de auto bajo (Sports/Muscle),Entrar y sentarse (cierra puerta al final) - lado Right,Pending,Art/Export/Animations/Vehicle/A_Veh_Low_Enter_Right.fbx,,,False,True,True,2,P13 FAVVehicleEntryAnims.Enter; montaje FullBody; warps VehicleDoor/VehicleSeat; puede generarse espejando Left
+A_Veh_Low_Exit_Right,Vehicle,Entrar/salir de auto bajo (Sports/Muscle),Bajar del vehiculo detenido - lado Right,Pending,Art/Export/Animations/Vehicle/A_Veh_Low_Exit_Right.fbx,,,False,True,True,2,P13 FAVVehicleEntryAnims.Exit; montaje FullBody; warps VehicleDoor/VehicleSeat; puede generarse espejando Left
+A_Veh_Low_JackDriver_Right,Vehicle,Entrar/salir de auto bajo (Sports/Muscle),Abrir puerta y sacar al conductor a la fuerza - lado Right,Pending,Art/Export/Animations/Vehicle/A_Veh_Low_JackDriver_Right.fbx,,,False,True,True,2,P13 FAVVehicleEntryAnims.JackDriver; montaje FullBody; warps VehicleDoor/VehicleSeat; puede generarse espejando Left
+A_Veh_Low_BeingJacked_Right,Vehicle,Entrar/salir de auto bajo (Sports/Muscle),Ser sacado del asiento por otro (victima) - lado Right,Pending,Art/Export/Animations/Vehicle/A_Veh_Low_BeingJacked_Right.fbx,,,False,False,True,2,P13 FAVVehicleEntryAnims.BeingJacked; montaje FullBody; warps VehicleDoor/VehicleSeat; puede generarse espejando Left
+A_Veh_Low_JumpOut_Right,Vehicle,Entrar/salir de auto bajo (Sports/Muscle),Tirarse del vehiculo en movimiento (antes del ragdoll) - lado Right,Pending,Art/Export/Animations/Vehicle/A_Veh_Low_JumpOut_Right.fbx,,,False,True,True,2,P13 FAVVehicleEntryAnims.JumpOut; montaje FullBody; warps VehicleDoor/VehicleSeat; puede generarse espejando Left
+A_Veh_High_OpenDoor_Left,Vehicle,Entrar/salir de vehiculo alto (SUV/Truck),Abrir puerta del conductor/pasajero - lado Left,Pending,Art/Export/Animations/Vehicle/A_Veh_High_OpenDoor_Left.fbx,,,False,True,True,1,P13 FAVVehicleEntryAnims.OpenDoor; montaje FullBody; warps VehicleDoor/VehicleSeat
+A_Veh_High_Enter_Left,Vehicle,Entrar/salir de vehiculo alto (SUV/Truck),Entrar y sentarse (cierra puerta al final) - lado Left,Pending,Art/Export/Animations/Vehicle/A_Veh_High_Enter_Left.fbx,,,False,True,True,1,P13 FAVVehicleEntryAnims.Enter; montaje FullBody; warps VehicleDoor/VehicleSeat
+A_Veh_High_Exit_Left,Vehicle,Entrar/salir de vehiculo alto (SUV/Truck),Bajar del vehiculo detenido - lado Left,Pending,Art/Export/Animations/Vehicle/A_Veh_High_Exit_Left.fbx,,,False,True,True,1,P13 FAVVehicleEntryAnims.Exit; montaje FullBody; warps VehicleDoor/VehicleSeat
+A_Veh_High_JackDriver_Left,Vehicle,Entrar/salir de vehiculo alto (SUV/Truck),Abrir puerta y sacar al conductor a la fuerza - lado Left,Pending,Art/Export/Animations/Vehicle/A_Veh_High_JackDriver_Left.fbx,,,False,True,True,1,P13 FAVVehicleEntryAnims.JackDriver; montaje FullBody; warps VehicleDoor/VehicleSeat
+A_Veh_High_BeingJacked_Left,Vehicle,Entrar/salir de vehiculo alto (SUV/Truck),Ser sacado del asiento por otro (victima) - lado Left,Pending,Art/Export/Animations/Vehicle/A_Veh_High_BeingJacked_Left.fbx,,,False,False,True,1,P13 FAVVehicleEntryAnims.BeingJacked; montaje FullBody; warps VehicleDoor/VehicleSeat
+A_Veh_High_JumpOut_Left,Vehicle,Entrar/salir de vehiculo alto (SUV/Truck),Tirarse del vehiculo en movimiento (antes del ragdoll) - lado Left,Pending,Art/Export/Animations/Vehicle/A_Veh_High_JumpOut_Left.fbx,,,False,True,True,2,P13 FAVVehicleEntryAnims.JumpOut; montaje FullBody; warps VehicleDoor/VehicleSeat
+A_Veh_High_OpenDoor_Right,Vehicle,Entrar/salir de vehiculo alto (SUV/Truck),Abrir puerta del conductor/pasajero - lado Right,Pending,Art/Export/Animations/Vehicle/A_Veh_High_OpenDoor_Right.fbx,,,False,True,True,2,P13 FAVVehicleEntryAnims.OpenDoor; montaje FullBody; warps VehicleDoor/VehicleSeat; puede generarse espejando Left
+A_Veh_High_Enter_Right,Vehicle,Entrar/salir de vehiculo alto (SUV/Truck),Entrar y sentarse (cierra puerta al final) - lado Right,Pending,Art/Export/Animations/Vehicle/A_Veh_High_Enter_Right.fbx,,,False,True,True,2,P13 FAVVehicleEntryAnims.Enter; montaje FullBody; warps VehicleDoor/VehicleSeat; puede generarse espejando Left
+A_Veh_High_Exit_Right,Vehicle,Entrar/salir de vehiculo alto (SUV/Truck),Bajar del vehiculo detenido - lado Right,Pending,Art/Export/Animations/Vehicle/A_Veh_High_Exit_Right.fbx,,,False,True,True,2,P13 FAVVehicleEntryAnims.Exit; montaje FullBody; warps VehicleDoor/VehicleSeat; puede generarse espejando Left
+A_Veh_High_JackDriver_Right,Vehicle,Entrar/salir de vehiculo alto (SUV/Truck),Abrir puerta y sacar al conductor a la fuerza - lado Right,Pending,Art/Export/Animations/Vehicle/A_Veh_High_JackDriver_Right.fbx,,,False,True,True,2,P13 FAVVehicleEntryAnims.JackDriver; montaje FullBody; warps VehicleDoor/VehicleSeat; puede generarse espejando Left
+A_Veh_High_BeingJacked_Right,Vehicle,Entrar/salir de vehiculo alto (SUV/Truck),Ser sacado del asiento por otro (victima) - lado Right,Pending,Art/Export/Animations/Vehicle/A_Veh_High_BeingJacked_Right.fbx,,,False,False,True,2,P13 FAVVehicleEntryAnims.BeingJacked; montaje FullBody; warps VehicleDoor/VehicleSeat; puede generarse espejando Left
+A_Veh_High_JumpOut_Right,Vehicle,Entrar/salir de vehiculo alto (SUV/Truck),Tirarse del vehiculo en movimiento (antes del ragdoll) - lado Right,Pending,Art/Export/Animations/Vehicle/A_Veh_High_JumpOut_Right.fbx,,,False,True,True,2,P13 FAVVehicleEntryAnims.JumpOut; montaje FullBody; warps VehicleDoor/VehicleSeat; puede generarse espejando Left
+A_Veh_Moto_Mount_Left,Vehicle,Moto (P13 clase Motorcycle),Subirse a la moto por la Left,Pending,Art/Export/Animations/Vehicle/A_Veh_Moto_Mount_Left.fbx,,,False,True,True,2,P13 Motorcycle Enter
+A_Veh_Moto_Dismount_Left,Vehicle,Moto (P13 clase Motorcycle),Bajarse de la moto por la Left,Pending,Art/Export/Animations/Vehicle/A_Veh_Moto_Dismount_Left.fbx,,,False,True,True,2,P13 Motorcycle Exit
+A_Veh_Moto_JackRider_Left,Vehicle,Moto (P13 clase Motorcycle),Tirar al conductor de la moto por la Left,Pending,Art/Export/Animations/Vehicle/A_Veh_Moto_JackRider_Left.fbx,,,False,True,True,3,P13 Motorcycle JackDriver
+A_Veh_Moto_BeingJacked_Left,Vehicle,Moto (P13 clase Motorcycle),Ser tirado de la moto por la Left,Pending,Art/Export/Animations/Vehicle/A_Veh_Moto_BeingJacked_Left.fbx,,,False,False,True,3,P13 Motorcycle BeingJacked
+A_Veh_Moto_Mount_Right,Vehicle,Moto (P13 clase Motorcycle),Subirse a la moto por la Right,Pending,Art/Export/Animations/Vehicle/A_Veh_Moto_Mount_Right.fbx,,,False,True,True,2,P13 Motorcycle Enter
+A_Veh_Moto_Dismount_Right,Vehicle,Moto (P13 clase Motorcycle),Bajarse de la moto por la Right,Pending,Art/Export/Animations/Vehicle/A_Veh_Moto_Dismount_Right.fbx,,,False,True,True,2,P13 Motorcycle Exit
+A_Veh_Moto_JackRider_Right,Vehicle,Moto (P13 clase Motorcycle),Tirar al conductor de la moto por la Right,Pending,Art/Export/Animations/Vehicle/A_Veh_Moto_JackRider_Right.fbx,,,False,True,True,3,P13 Motorcycle JackDriver
+A_Veh_Moto_BeingJacked_Right,Vehicle,Moto (P13 clase Motorcycle),Ser tirado de la moto por la Right,Pending,Art/Export/Animations/Vehicle/A_Veh_Moto_BeingJacked_Right.fbx,,,False,False,True,3,P13 Motorcycle BeingJacked
+A_Veh_Moto_JumpOff,Vehicle,Moto (P13 clase Motorcycle),Saltar de la moto en movimiento,Pending,Art/Export/Animations/Vehicle/A_Veh_Moto_JumpOff.fbx,,,False,True,False,3,P13 Motorcycle JumpOut
+A_Veh_Moto_Ride_Idle,Vehicle,Moto (P13 clase Motorcycle),Pose de manejo de moto,Pending,Art/Export/Animations/Vehicle/A_Veh_Moto_Ride_Idle.fbx,,,True,False,False,2,
+A_Veh_Moto_Lean_Left,Vehicle,Moto (P13 clase Motorcycle),Inclinarse en curva izquierda (aditiva),Pending,Art/Export/Animations/Vehicle/A_Veh_Moto_Lean_Left.fbx,,,False,False,True,2,
+A_Veh_Moto_Lean_Right,Vehicle,Moto (P13 clase Motorcycle),Inclinarse en curva derecha (aditiva),Pending,Art/Export/Animations/Vehicle/A_Veh_Moto_Lean_Right.fbx,,,False,False,True,2,
+A_Veh_Moto_Wheelie,Vehicle,Moto (P13 clase Motorcycle),Wheelie (cuerpo atras),Pending,Art/Export/Animations/Vehicle/A_Veh_Moto_Wheelie.fbx,,,True,False,False,3,
+A_Veh_Std_Driver_Idle,Vehicle,Dentro del vehiculo,Conductor sentado manos al volante en auto estandar (Compact),Pending,Art/Export/Animations/Vehicle/A_Veh_Std_Driver_Idle.fbx,,,True,False,False,1,P10 VehicleClass; IK de manos al volante P11
+A_Veh_Std_Passenger_Idle,Vehicle,Dentro del vehiculo,Pasajero sentado en auto estandar (Compact),Pending,Art/Export/Animations/Vehicle/A_Veh_Std_Passenger_Idle.fbx,,,True,False,False,1,
+A_Veh_Low_Driver_Idle,Vehicle,Dentro del vehiculo,Conductor sentado manos al volante en auto bajo (Sports/Muscle),Pending,Art/Export/Animations/Vehicle/A_Veh_Low_Driver_Idle.fbx,,,True,False,False,1,P10 VehicleClass; IK de manos al volante P11
+A_Veh_Low_Passenger_Idle,Vehicle,Dentro del vehiculo,Pasajero sentado en auto bajo (Sports/Muscle),Pending,Art/Export/Animations/Vehicle/A_Veh_Low_Passenger_Idle.fbx,,,True,False,False,1,
+A_Veh_High_Driver_Idle,Vehicle,Dentro del vehiculo,Conductor sentado manos al volante en vehiculo alto (SUV/Truck),Pending,Art/Export/Animations/Vehicle/A_Veh_High_Driver_Idle.fbx,,,True,False,False,1,P10 VehicleClass; IK de manos al volante P11
+A_Veh_High_Passenger_Idle,Vehicle,Dentro del vehiculo,Pasajero sentado en vehiculo alto (SUV/Truck),Pending,Art/Export/Animations/Vehicle/A_Veh_High_Passenger_Idle.fbx,,,True,False,False,1,
+A_Veh_Driver_Steer_Left,Vehicle,Dentro del vehiculo,Volante girado a fondo a la izquierda (pose aditiva),Pending,Art/Export/Animations/Vehicle/A_Veh_Driver_Steer_Left.fbx,,,False,False,True,1,Blend por VehicleSteering
+A_Veh_Driver_Steer_Right,Vehicle,Dentro del vehiculo,Volante girado a fondo a la derecha (pose aditiva),Pending,Art/Export/Animations/Vehicle/A_Veh_Driver_Steer_Right.fbx,,,False,False,True,1,Blend por VehicleSteering
+A_Veh_Driver_LookBack_Reverse,Vehicle,Dentro del vehiculo,Mirar hacia atras para dar marcha atras,Pending,Art/Export/Animations/Vehicle/A_Veh_Driver_LookBack_Reverse.fbx,,,False,False,False,2,
+A_Veh_Driver_Horn,Vehicle,Dentro del vehiculo,Tocar bocina,Pending,Art/Export/Animations/Vehicle/A_Veh_Driver_Horn.fbx,,,False,False,False,3,
+A_Veh_Driver_Brace_Crash,Vehicle,Dentro del vehiculo,Prepararse para el choque (brazos rigidos),Pending,Art/Export/Animations/Vehicle/A_Veh_Driver_Brace_Crash.fbx,,,False,False,False,2,
+A_Veh_Driver_Impact_Front,Vehicle,Dentro del vehiculo,Golpe hacia adelante por choque frontal (aditiva),Pending,Art/Export/Animations/Vehicle/A_Veh_Driver_Impact_Front.fbx,,,False,False,False,2,
+A_Veh_Driver_Impact_Side,Vehicle,Dentro del vehiculo,Golpe lateral por choque (aditiva),Pending,Art/Export/Animations/Vehicle/A_Veh_Driver_Impact_Side.fbx,,,False,False,True,2,
+A_Veh_Driver_Shift_Gear,Vehicle,Dentro del vehiculo,Cambio de marcha con la mano derecha,Pending,Art/Export/Animations/Vehicle/A_Veh_Driver_Shift_Gear.fbx,,,False,False,False,3,
+A_Veh_DriveBy_Pistol_Left,Vehicle,Dentro del vehiculo,Disparar pistola por la ventana izquierda manejando,Pending,Art/Export/Animations/Vehicle/A_Veh_DriveBy_Pistol_Left.fbx,,,False,False,False,2,Capa superior
+A_Veh_DriveBy_Pistol_Right,Vehicle,Dentro del vehiculo,Disparar pistola por la ventana derecha (pasajero),Pending,Art/Export/Animations/Vehicle/A_Veh_DriveBy_Pistol_Right.fbx,,,False,False,True,2,Capa superior
+A_Veh_Passenger_Lean_Out_Shoot,Vehicle,Dentro del vehiculo,Pasajero se asoma por la ventana a disparar,Pending,Art/Export/Animations/Vehicle/A_Veh_Passenger_Lean_Out_Shoot.fbx,,,False,False,False,3,
+A_Veh_Trunk_Open,Vehicle,Interaccion con vehiculo,Abrir el baul,Pending,Art/Export/Animations/Vehicle/A_Veh_Trunk_Open.fbx,,,False,True,False,2,Tambien guardar botin (Loot)
+A_Veh_Trunk_Close,Vehicle,Interaccion con vehiculo,Cerrar el baul,Pending,Art/Export/Animations/Vehicle/A_Veh_Trunk_Close.fbx,,,False,True,False,2,
+A_Veh_Hood_Repair_Loop,Vehicle,Interaccion con vehiculo,Reparar motor con el capot abierto,Pending,Art/Export/Animations/Vehicle/A_Veh_Hood_Repair_Loop.fbx,,,True,False,False,3,
+A_Veh_Push_Vehicle,Vehicle,Interaccion con vehiculo,Empujar vehiculo averiado,Pending,Art/Export/Animations/Vehicle/A_Veh_Push_Vehicle.fbx,,,True,True,False,3,
+A_Veh_Dodge_Jump_Hood,Vehicle,Peaton esquiva vehiculo,Saltar sobre el capo para esquivar un auto,Pending,Art/Export/Animations/Vehicle/A_Veh_Dodge_Jump_Hood.fbx,,,False,True,False,3,
+A_Veh_Dodge_Dive_Side,Vehicle,Peaton esquiva vehiculo,Tirarse al costado para esquivar un auto,Pending,Art/Export/Animations/Vehicle/A_Veh_Dodge_Dive_Side.fbx,,,False,True,True,2,
+A_Melee_Unarmed_Idle_Guard,Melee,Cuerpo a cuerpo sin armas,Guardia de pelea,Pending,Art/Export/Animations/Melee/A_Melee_Unarmed_Idle_Guard.fbx,,,True,False,False,1,
+A_Melee_Unarmed_Move_Guard,Melee,Cuerpo a cuerpo sin armas,Desplazarse en guardia (ciclo),Pending,Art/Export/Animations/Melee/A_Melee_Unarmed_Move_Guard.fbx,,,True,True,False,2,
+A_Melee_Unarmed_Jab,Melee,Cuerpo a cuerpo sin armas,Jab rapido,Pending,Art/Export/Animations/Melee/A_Melee_Unarmed_Jab.fbx,,,False,True,False,1,Ventana de golpe con notify; impacto genera Melee (P08)
+A_Melee_Unarmed_Cross,Melee,Cuerpo a cuerpo sin armas,Directo de derecha,Pending,Art/Export/Animations/Melee/A_Melee_Unarmed_Cross.fbx,,,False,True,False,1,
+A_Melee_Unarmed_Hook_Left,Melee,Cuerpo a cuerpo sin armas,Gancho izquierdo,Pending,Art/Export/Animations/Melee/A_Melee_Unarmed_Hook_Left.fbx,,,False,True,True,2,
+A_Melee_Unarmed_Hook_Right,Melee,Cuerpo a cuerpo sin armas,Gancho derecho,Pending,Art/Export/Animations/Melee/A_Melee_Unarmed_Hook_Right.fbx,,,False,True,True,2,
+A_Melee_Unarmed_Uppercut,Melee,Cuerpo a cuerpo sin armas,Uppercut (posible knockout),Pending,Art/Export/Animations/Melee/A_Melee_Unarmed_Uppercut.fbx,,,False,True,False,2,
+A_Melee_Unarmed_Kick_Front,Melee,Cuerpo a cuerpo sin armas,Patada frontal / empujar,Pending,Art/Export/Animations/Melee/A_Melee_Unarmed_Kick_Front.fbx,,,False,True,False,2,
+A_Melee_Unarmed_Kick_Low,Melee,Cuerpo a cuerpo sin armas,Patada baja a la pierna,Pending,Art/Export/Animations/Melee/A_Melee_Unarmed_Kick_Low.fbx,,,False,True,False,3,
+A_Melee_Unarmed_Combo_3,Melee,Cuerpo a cuerpo sin armas,Combo de tres golpes,Pending,Art/Export/Animations/Melee/A_Melee_Unarmed_Combo_3.fbx,,,False,True,False,2,
+A_Melee_Unarmed_Block,Melee,Cuerpo a cuerpo sin armas,Bloquear (loop),Pending,Art/Export/Animations/Melee/A_Melee_Unarmed_Block.fbx,,,True,False,False,2,
+A_Melee_Unarmed_Block_Hit,Melee,Cuerpo a cuerpo sin armas,Recibir golpe bloqueando,Pending,Art/Export/Animations/Melee/A_Melee_Unarmed_Block_Hit.fbx,,,False,False,False,2,
+A_Melee_Unarmed_Dodge_Left,Melee,Cuerpo a cuerpo sin armas,Esquivar a la izquierda,Pending,Art/Export/Animations/Melee/A_Melee_Unarmed_Dodge_Left.fbx,,,False,True,True,2,
+A_Melee_Unarmed_Dodge_Right,Melee,Cuerpo a cuerpo sin armas,Esquivar a la derecha,Pending,Art/Export/Animations/Melee/A_Melee_Unarmed_Dodge_Right.fbx,,,False,True,True,2,
+A_Melee_Unarmed_Dodge_Back,Melee,Cuerpo a cuerpo sin armas,Esquivar hacia atras,Pending,Art/Export/Animations/Melee/A_Melee_Unarmed_Dodge_Back.fbx,,,False,True,False,2,
+A_Melee_Unarmed_Shove,Melee,Cuerpo a cuerpo sin armas,Empujon con dos manos,Pending,Art/Export/Animations/Melee/A_Melee_Unarmed_Shove.fbx,,,False,True,False,1,Tambien para abrirse paso entre jugadores
+A_Melee_Unarmed_Grab_Headbutt,Melee,Cuerpo a cuerpo sin armas,Agarrar y cabezazo,Pending,Art/Export/Animations/Melee/A_Melee_Unarmed_Grab_Headbutt.fbx,,,False,True,False,3,
+A_Melee_Unarmed_Ground_Stomp,Melee,Cuerpo a cuerpo sin armas,Pisotear a alguien en el piso,Pending,Art/Export/Animations/Melee/A_Melee_Unarmed_Ground_Stomp.fbx,,,False,True,False,3,
+A_Melee_Unarmed_Takedown_Rear,Melee,Cuerpo a cuerpo sin armas,Derribo sigiloso por detras (atacante),Pending,Art/Export/Animations/Melee/A_Melee_Unarmed_Takedown_Rear.fbx,,,False,True,False,3,Par sincronizado con A_Melee_Unarmed_Takedown_Rear_Victim
+A_Melee_Unarmed_Takedown_Rear_Victim,Melee,Cuerpo a cuerpo sin armas,Derribo sigiloso por detras (victima) termina en ragdoll,Pending,Art/Export/Animations/Melee/A_Melee_Unarmed_Takedown_Rear_Victim.fbx,,,False,True,False,3,
+A_Melee_Bat_Idle,Melee,Cuerpo a cuerpo con armas,Idle con bate / palo,Pending,Art/Export/Animations/Melee/A_Melee_Bat_Idle.fbx,,,True,False,False,2,
+A_Melee_Bat_Swing_Left,Melee,Cuerpo a cuerpo con armas,Batazo de derecha a izquierda,Pending,Art/Export/Animations/Melee/A_Melee_Bat_Swing_Left.fbx,,,False,True,True,2,
+A_Melee_Bat_Swing_Right,Melee,Cuerpo a cuerpo con armas,Batazo de izquierda a derecha,Pending,Art/Export/Animations/Melee/A_Melee_Bat_Swing_Right.fbx,,,False,True,True,2,
+A_Melee_Bat_Overhead,Melee,Cuerpo a cuerpo con armas,Golpe de arriba hacia abajo,Pending,Art/Export/Animations/Melee/A_Melee_Bat_Overhead.fbx,,,False,True,False,3,
+A_Melee_Knife_Idle,Melee,Cuerpo a cuerpo con armas,Idle con cuchillo,Pending,Art/Export/Animations/Melee/A_Melee_Knife_Idle.fbx,,,True,False,False,2,
+A_Melee_Knife_Slash,Melee,Cuerpo a cuerpo con armas,Corte horizontal,Pending,Art/Export/Animations/Melee/A_Melee_Knife_Slash.fbx,,,False,True,False,2,
+A_Melee_Knife_Stab,Melee,Cuerpo a cuerpo con armas,Punalada frontal,Pending,Art/Export/Animations/Melee/A_Melee_Knife_Stab.fbx,,,False,True,False,2,
+A_Melee_Pistol_Whip,Melee,Cuerpo a cuerpo con armas,Culatazo con pistola,Pending,Art/Export/Animations/Melee/A_Melee_Pistol_Whip.fbx,,,False,True,False,2,
+A_Melee_Rifle_Butt,Melee,Cuerpo a cuerpo con armas,Culatazo con rifle,Pending,Art/Export/Animations/Melee/A_Melee_Rifle_Butt.fbx,,,False,True,False,2,
+A_Wpn_Pistol_Idle,Weapons,Armas: pistola (capa superior),Pose relajada con pistola,Pending,Art/Export/Animations/Weapons/A_Wpn_Pistol_Idle.fbx,,,True,False,False,1,Slot UpperBody
+A_Wpn_Pistol_Aim_Idle,Weapons,Armas: pistola (capa superior),Pose apuntando con pistola,Pending,Art/Export/Animations/Weapons/A_Wpn_Pistol_Aim_Idle.fbx,,,True,False,False,1,Slot UpperBody
+A_Wpn_Pistol_AimPoses,Weapons,Armas: pistola (capa superior),"9 poses de apuntado (CC,CU,CD,LC,LU,LD,RC,RU,RD) para AimOffset de pistola",Pending,Art/Export/Animations/Weapons/A_Wpn_Pistol_AimPoses.fbx,,,False,False,False,1,1 frame por pose; AimOffset en editor
+A_Wpn_Pistol_Fire,Weapons,Armas: pistola (capa superior),Disparo / retroceso de pistola (aditiva),Pending,Art/Export/Animations/Weapons/A_Wpn_Pistol_Fire.fbx,,,False,False,False,1,Slot Additive
+A_Wpn_Pistol_Reload,Weapons,Armas: pistola (capa superior),Recarga de pistola,Pending,Art/Export/Animations/Weapons/A_Wpn_Pistol_Reload.fbx,,,False,False,False,1,Slot UpperBody; notifies de cargador
+A_Wpn_Pistol_Equip,Weapons,Armas: pistola (capa superior),Desenfundar pistola,Pending,Art/Export/Animations/Weapons/A_Wpn_Pistol_Equip.fbx,,,False,False,False,1,Slot UpperBody
+A_Wpn_Pistol_Holster,Weapons,Armas: pistola (capa superior),Enfundar pistola,Pending,Art/Export/Animations/Weapons/A_Wpn_Pistol_Holster.fbx,,,False,False,False,1,Slot UpperBody
+A_Wpn_Rifle_Idle,Weapons,Armas: rifle de asalto (capa superior),Pose relajada con rifle de asalto,Pending,Art/Export/Animations/Weapons/A_Wpn_Rifle_Idle.fbx,,,True,False,False,1,Slot UpperBody
+A_Wpn_Rifle_Aim_Idle,Weapons,Armas: rifle de asalto (capa superior),Pose apuntando con rifle de asalto,Pending,Art/Export/Animations/Weapons/A_Wpn_Rifle_Aim_Idle.fbx,,,True,False,False,1,Slot UpperBody
+A_Wpn_Rifle_AimPoses,Weapons,Armas: rifle de asalto (capa superior),"9 poses de apuntado (CC,CU,CD,LC,LU,LD,RC,RU,RD) para AimOffset de rifle de asalto",Pending,Art/Export/Animations/Weapons/A_Wpn_Rifle_AimPoses.fbx,,,False,False,False,1,1 frame por pose; AimOffset en editor
+A_Wpn_Rifle_Fire,Weapons,Armas: rifle de asalto (capa superior),Disparo / retroceso de rifle de asalto (aditiva),Pending,Art/Export/Animations/Weapons/A_Wpn_Rifle_Fire.fbx,,,False,False,False,1,Slot Additive
+A_Wpn_Rifle_Reload,Weapons,Armas: rifle de asalto (capa superior),Recarga de rifle de asalto,Pending,Art/Export/Animations/Weapons/A_Wpn_Rifle_Reload.fbx,,,False,False,False,1,Slot UpperBody; notifies de cargador
+A_Wpn_Rifle_Equip,Weapons,Armas: rifle de asalto (capa superior),Desenfundar rifle de asalto,Pending,Art/Export/Animations/Weapons/A_Wpn_Rifle_Equip.fbx,,,False,False,False,1,Slot UpperBody
+A_Wpn_Rifle_Holster,Weapons,Armas: rifle de asalto (capa superior),Enfundar rifle de asalto,Pending,Art/Export/Animations/Weapons/A_Wpn_Rifle_Holster.fbx,,,False,False,False,1,Slot UpperBody
+A_Wpn_SMG_Idle,Weapons,Armas: subfusil (capa superior),Pose relajada con subfusil,Pending,Art/Export/Animations/Weapons/A_Wpn_SMG_Idle.fbx,,,True,False,False,2,Slot UpperBody
+A_Wpn_SMG_Aim_Idle,Weapons,Armas: subfusil (capa superior),Pose apuntando con subfusil,Pending,Art/Export/Animations/Weapons/A_Wpn_SMG_Aim_Idle.fbx,,,True,False,False,2,Slot UpperBody
+A_Wpn_SMG_AimPoses,Weapons,Armas: subfusil (capa superior),"9 poses de apuntado (CC,CU,CD,LC,LU,LD,RC,RU,RD) para AimOffset de subfusil",Pending,Art/Export/Animations/Weapons/A_Wpn_SMG_AimPoses.fbx,,,False,False,False,2,1 frame por pose; AimOffset en editor
+A_Wpn_SMG_Fire,Weapons,Armas: subfusil (capa superior),Disparo / retroceso de subfusil (aditiva),Pending,Art/Export/Animations/Weapons/A_Wpn_SMG_Fire.fbx,,,False,False,False,2,Slot Additive
+A_Wpn_SMG_Reload,Weapons,Armas: subfusil (capa superior),Recarga de subfusil,Pending,Art/Export/Animations/Weapons/A_Wpn_SMG_Reload.fbx,,,False,False,False,2,Slot UpperBody; notifies de cargador
+A_Wpn_SMG_Equip,Weapons,Armas: subfusil (capa superior),Desenfundar subfusil,Pending,Art/Export/Animations/Weapons/A_Wpn_SMG_Equip.fbx,,,False,False,False,2,Slot UpperBody
+A_Wpn_SMG_Holster,Weapons,Armas: subfusil (capa superior),Enfundar subfusil,Pending,Art/Export/Animations/Weapons/A_Wpn_SMG_Holster.fbx,,,False,False,False,2,Slot UpperBody
+A_Wpn_Shotgun_Idle,Weapons,Armas: escopeta (capa superior),Pose relajada con escopeta,Pending,Art/Export/Animations/Weapons/A_Wpn_Shotgun_Idle.fbx,,,True,False,False,2,Slot UpperBody
+A_Wpn_Shotgun_Aim_Idle,Weapons,Armas: escopeta (capa superior),Pose apuntando con escopeta,Pending,Art/Export/Animations/Weapons/A_Wpn_Shotgun_Aim_Idle.fbx,,,True,False,False,2,Slot UpperBody
+A_Wpn_Shotgun_AimPoses,Weapons,Armas: escopeta (capa superior),"9 poses de apuntado (CC,CU,CD,LC,LU,LD,RC,RU,RD) para AimOffset de escopeta",Pending,Art/Export/Animations/Weapons/A_Wpn_Shotgun_AimPoses.fbx,,,False,False,False,2,1 frame por pose; AimOffset en editor
+A_Wpn_Shotgun_Fire,Weapons,Armas: escopeta (capa superior),Disparo / retroceso de escopeta (aditiva),Pending,Art/Export/Animations/Weapons/A_Wpn_Shotgun_Fire.fbx,,,False,False,False,2,Slot Additive
+A_Wpn_Shotgun_Reload,Weapons,Armas: escopeta (capa superior),Recarga de escopeta,Pending,Art/Export/Animations/Weapons/A_Wpn_Shotgun_Reload.fbx,,,False,False,False,2,Slot UpperBody; notifies de cargador
+A_Wpn_Shotgun_Equip,Weapons,Armas: escopeta (capa superior),Desenfundar escopeta,Pending,Art/Export/Animations/Weapons/A_Wpn_Shotgun_Equip.fbx,,,False,False,False,2,Slot UpperBody
+A_Wpn_Shotgun_Holster,Weapons,Armas: escopeta (capa superior),Enfundar escopeta,Pending,Art/Export/Animations/Weapons/A_Wpn_Shotgun_Holster.fbx,,,False,False,False,2,Slot UpperBody
+A_Wpn_Shotgun_Pump,Weapons,Armas: escopeta (capa superior),Bombear la escopeta entre disparos,Pending,Art/Export/Animations/Weapons/A_Wpn_Shotgun_Pump.fbx,,,False,False,False,2,
+A_Wpn_Shotgun_Reload_Start,Weapons,Armas: escopeta (capa superior),Inicio de recarga cartucho a cartucho,Pending,Art/Export/Animations/Weapons/A_Wpn_Shotgun_Reload_Start.fbx,,,False,False,False,3,
+A_Wpn_Shotgun_Reload_Loop,Weapons,Armas: escopeta (capa superior),Insertar un cartucho (loop),Pending,Art/Export/Animations/Weapons/A_Wpn_Shotgun_Reload_Loop.fbx,,,True,False,False,3,
+A_Wpn_Shotgun_Reload_End,Weapons,Armas: escopeta (capa superior),Fin de recarga y bombeo,Pending,Art/Export/Animations/Weapons/A_Wpn_Shotgun_Reload_End.fbx,,,False,False,False,3,
+A_Wpn_Sniper_Bolt_Cycle,Weapons,Armas: rifle de precision,Accionar cerrojo,Pending,Art/Export/Animations/Weapons/A_Wpn_Sniper_Bolt_Cycle.fbx,,,False,False,False,3,
+A_Wpn_Throw_Overhand,Weapons,Armas arrojadizas,Lanzar granada por arriba,Pending,Art/Export/Animations/Weapons/A_Wpn_Throw_Overhand.fbx,,,False,False,False,2,
+A_Wpn_Throw_Underhand,Weapons,Armas arrojadizas,Lanzar granada rodando por abajo,Pending,Art/Export/Animations/Weapons/A_Wpn_Throw_Underhand.fbx,,,False,False,False,3,
+A_Wpn_Throw_Molotov,Weapons,Armas arrojadizas,Encender y lanzar molotov,Pending,Art/Export/Animations/Weapons/A_Wpn_Throw_Molotov.fbx,,,False,False,False,3,
+A_Wpn_Cover_Enter,Weapons,Coberturas,Pegarse a una cobertura,Pending,Art/Export/Animations/Weapons/A_Wpn_Cover_Enter.fbx,,,False,True,False,2,
+A_Wpn_Cover_Idle_Low,Weapons,Coberturas,En cobertura baja agachado,Pending,Art/Export/Animations/Weapons/A_Wpn_Cover_Idle_Low.fbx,,,True,False,False,2,
+A_Wpn_Cover_Idle_High,Weapons,Coberturas,En cobertura alta de pie,Pending,Art/Export/Animations/Weapons/A_Wpn_Cover_Idle_High.fbx,,,True,False,False,2,
+A_Wpn_Cover_Move_Left,Weapons,Coberturas,Moverse en cobertura a la izquierda,Pending,Art/Export/Animations/Weapons/A_Wpn_Cover_Move_Left.fbx,,,True,True,True,2,
+A_Wpn_Cover_Move_Right,Weapons,Coberturas,Moverse en cobertura a la derecha,Pending,Art/Export/Animations/Weapons/A_Wpn_Cover_Move_Right.fbx,,,True,True,True,2,
+A_Wpn_Cover_Peek_Fire_Left,Weapons,Coberturas,Asomarse por la izquierda y disparar,Pending,Art/Export/Animations/Weapons/A_Wpn_Cover_Peek_Fire_Left.fbx,,,False,False,True,2,
+A_Wpn_Cover_Peek_Fire_Right,Weapons,Coberturas,Asomarse por la derecha y disparar,Pending,Art/Export/Animations/Weapons/A_Wpn_Cover_Peek_Fire_Right.fbx,,,False,False,True,2,
+A_Wpn_Cover_Blind_Fire,Weapons,Coberturas,Disparo a ciegas sobre la cobertura,Pending,Art/Export/Animations/Weapons/A_Wpn_Cover_Blind_Fire.fbx,,,False,False,False,3,
+A_Wpn_Cover_Exit,Weapons,Coberturas,Salir de cobertura,Pending,Art/Export/Animations/Weapons/A_Wpn_Cover_Exit.fbx,,,False,True,False,2,
+A_Wpn_Switch_Quick,Weapons,Manejo de armas,Cambio rapido de arma,Pending,Art/Export/Animations/Weapons/A_Wpn_Switch_Quick.fbx,,,False,False,False,2,Slot UpperBody
+A_Wpn_Pickup_Ground,Weapons,Manejo de armas,Agachado a levantar arma del piso,Pending,Art/Export/Animations/Weapons/A_Wpn_Pickup_Ground.fbx,,,False,True,False,2,
+A_Wpn_Drop,Weapons,Manejo de armas,Soltar el arma (desarmarse / rendirse),Pending,Art/Export/Animations/Weapons/A_Wpn_Drop.fbx,,,False,False,False,2,
+A_Wpn_Jam_Clear,Weapons,Manejo de armas,Destrabar arma encasquillada,Pending,Art/Export/Animations/Weapons/A_Wpn_Jam_Clear.fbx,,,False,False,False,3,
+A_React_Stumble_Forward,Reactions,Reacciones de impacto (P06),Tropezar hacia Forward por empujon/golpe,Pending,Art/Export/Animations/Reactions/A_React_Stumble_Forward.fbx,,,False,True,False,1,P06 UAVImpactReactionDefinition.StumbleForward; montaje FullBody
+A_React_Stumble_Backward,Reactions,Reacciones de impacto (P06),Tropezar hacia Backward por empujon/golpe,Pending,Art/Export/Animations/Reactions/A_React_Stumble_Backward.fbx,,,False,True,False,1,P06 UAVImpactReactionDefinition.StumbleBackward; montaje FullBody
+A_React_Stumble_Left,Reactions,Reacciones de impacto (P06),Tropezar hacia Left por empujon/golpe,Pending,Art/Export/Animations/Reactions/A_React_Stumble_Left.fbx,,,False,True,True,1,P06 UAVImpactReactionDefinition.StumbleLeft; montaje FullBody
+A_React_Stumble_Right,Reactions,Reacciones de impacto (P06),Tropezar hacia Right por empujon/golpe,Pending,Art/Export/Animations/Reactions/A_React_Stumble_Right.fbx,,,False,True,True,1,P06 UAVImpactReactionDefinition.StumbleRight; montaje FullBody
+A_React_Hit_Head_Front,Reactions,Reacciones de impacto (P06),Impacto de bala en cabeza desde Front (aditiva),Pending,Art/Export/Animations/Reactions/A_React_Hit_Head_Front.fbx,,,False,False,False,1,P06; Slot Additive; se mezcla con fisica parcial
+A_React_Hit_Head_Back,Reactions,Reacciones de impacto (P06),Impacto de bala en cabeza desde Back (aditiva),Pending,Art/Export/Animations/Reactions/A_React_Hit_Head_Back.fbx,,,False,False,False,1,P06; Slot Additive; se mezcla con fisica parcial
+A_React_Hit_Chest_Front,Reactions,Reacciones de impacto (P06),Impacto de bala en pecho desde Front (aditiva),Pending,Art/Export/Animations/Reactions/A_React_Hit_Chest_Front.fbx,,,False,False,False,1,P06; Slot Additive; se mezcla con fisica parcial
+A_React_Hit_Chest_Back,Reactions,Reacciones de impacto (P06),Impacto de bala en pecho desde Back (aditiva),Pending,Art/Export/Animations/Reactions/A_React_Hit_Chest_Back.fbx,,,False,False,False,1,P06; Slot Additive; se mezcla con fisica parcial
+A_React_Hit_Abdomen_Front,Reactions,Reacciones de impacto (P06),Impacto de bala en abdomen desde Front (aditiva),Pending,Art/Export/Animations/Reactions/A_React_Hit_Abdomen_Front.fbx,,,False,False,False,2,P06; Slot Additive; se mezcla con fisica parcial
+A_React_Hit_Abdomen_Back,Reactions,Reacciones de impacto (P06),Impacto de bala en abdomen desde Back (aditiva),Pending,Art/Export/Animations/Reactions/A_React_Hit_Abdomen_Back.fbx,,,False,False,False,2,P06; Slot Additive; se mezcla con fisica parcial
+A_React_Hit_Shoulder_Left_Front,Reactions,Reacciones de impacto (P06),Impacto de bala en hombro izquierdo desde Front (aditiva),Pending,Art/Export/Animations/Reactions/A_React_Hit_Shoulder_Left_Front.fbx,,,False,False,True,2,P06; Slot Additive; se mezcla con fisica parcial
+A_React_Hit_Shoulder_Left_Back,Reactions,Reacciones de impacto (P06),Impacto de bala en hombro izquierdo desde Back (aditiva),Pending,Art/Export/Animations/Reactions/A_React_Hit_Shoulder_Left_Back.fbx,,,False,False,True,2,P06; Slot Additive; se mezcla con fisica parcial
+A_React_Hit_Shoulder_Right_Front,Reactions,Reacciones de impacto (P06),Impacto de bala en hombro derecho desde Front (aditiva),Pending,Art/Export/Animations/Reactions/A_React_Hit_Shoulder_Right_Front.fbx,,,False,False,True,2,P06; Slot Additive; se mezcla con fisica parcial
+A_React_Hit_Shoulder_Right_Back,Reactions,Reacciones de impacto (P06),Impacto de bala en hombro derecho desde Back (aditiva),Pending,Art/Export/Animations/Reactions/A_React_Hit_Shoulder_Right_Back.fbx,,,False,False,True,2,P06; Slot Additive; se mezcla con fisica parcial
+A_React_Hit_Leg_Left_Front,Reactions,Reacciones de impacto (P06),Impacto de bala en pierna izquierda desde Front (aditiva),Pending,Art/Export/Animations/Reactions/A_React_Hit_Leg_Left_Front.fbx,,,False,False,True,2,P06; Slot Additive; se mezcla con fisica parcial
+A_React_Hit_Leg_Left_Back,Reactions,Reacciones de impacto (P06),Impacto de bala en pierna izquierda desde Back (aditiva),Pending,Art/Export/Animations/Reactions/A_React_Hit_Leg_Left_Back.fbx,,,False,False,True,2,P06; Slot Additive; se mezcla con fisica parcial
+A_React_Hit_Leg_Right_Front,Reactions,Reacciones de impacto (P06),Impacto de bala en pierna derecha desde Front (aditiva),Pending,Art/Export/Animations/Reactions/A_React_Hit_Leg_Right_Front.fbx,,,False,False,True,2,P06; Slot Additive; se mezcla con fisica parcial
+A_React_Hit_Leg_Right_Back,Reactions,Reacciones de impacto (P06),Impacto de bala en pierna derecha desde Back (aditiva),Pending,Art/Export/Animations/Reactions/A_React_Hit_Leg_Right_Back.fbx,,,False,False,True,2,P06; Slot Additive; se mezcla con fisica parcial
+A_React_Flinch_Additive,Reactions,Reacciones de impacto (P06),Respingo generico (aditiva),Pending,Art/Export/Animations/Reactions/A_React_Flinch_Additive.fbx,,,False,False,False,1,Slot Additive
+A_React_Explosion_Nearby,Reactions,Reacciones de impacto (P06),Cubrirse por explosion cercana (sin ragdoll),Pending,Art/Export/Animations/Reactions/A_React_Explosion_Nearby.fbx,,,False,False,False,2,
+A_React_Tased_Loop,Reactions,Reacciones de impacto (P06),Convulsion por taser (loop),Pending,Art/Export/Animations/Reactions/A_React_Tased_Loop.fbx,,,True,False,False,1,Policia usa taser; termina en caida/ragdoll
+A_React_OnFire_Run,Reactions,Reacciones de impacto (P06),Correr en llamas,Pending,Art/Export/Animations/Reactions/A_React_OnFire_Run.fbx,,,True,True,False,3,
+A_React_Fear_Flinch,Reactions,Reacciones de impacto (P06),Sobresalto por disparos cercanos,Pending,Art/Export/Animations/Reactions/A_React_Fear_Flinch.fbx,,,False,False,False,2,
+A_React_GetUp_FaceUp,Reactions,Levantarse del ragdoll (P07),Levantarse boca arriba,Pending,Art/Export/Animations/Reactions/A_React_GetUp_FaceUp.fbx,,,False,True,False,1,P07 GetUpFaceUpMontage; primer frame = pose de piso (snapshot)
+A_React_GetUp_FaceDown,Reactions,Levantarse del ragdoll (P07),Levantarse boca abajo,Pending,Art/Export/Animations/Reactions/A_React_GetUp_FaceDown.fbx,,,False,True,False,1,P07 GetUpFaceDownMontage
+A_React_GetUp_Side_Left,Reactions,Levantarse del ragdoll (P07),Levantarse de costado izquierdo,Pending,Art/Export/Animations/Reactions/A_React_GetUp_Side_Left.fbx,,,False,True,True,3,P07 variante opcional
+A_React_GetUp_Side_Right,Reactions,Levantarse del ragdoll (P07),Levantarse de costado derecho,Pending,Art/Export/Animations/Reactions/A_React_GetUp_Side_Right.fbx,,,False,True,True,3,P07 variante opcional
+A_React_Downed_Enter,Reactions,Herido grave / abatido,Caer herido al piso (consciente),Pending,Art/Export/Animations/Reactions/A_React_Downed_Enter.fbx,,,False,True,False,1,Estado abatido antes de morir/reanimar
+A_React_Downed_Idle,Reactions,Herido grave / abatido,Abatido en el piso quejandose,Pending,Art/Export/Animations/Reactions/A_React_Downed_Idle.fbx,,,True,False,False,1,
+A_React_Downed_Crawl,Reactions,Herido grave / abatido,Arrastrarse herido,Pending,Art/Export/Animations/Reactions/A_React_Downed_Crawl.fbx,,,True,True,False,2,
+A_React_Revive_Helper,Reactions,Herido grave / abatido,Reanimar a un companero (quien ayuda),Pending,Art/Export/Animations/Reactions/A_React_Revive_Helper.fbx,,,True,False,False,2,Par con A_React_Revive_Downed
+A_React_Revive_Downed,Reactions,Herido grave / abatido,Ser reanimado y levantarse,Pending,Art/Export/Animations/Reactions/A_React_Revive_Downed.fbx,,,False,True,False,2,
+A_React_Death_Kneel,Reactions,Herido grave / abatido,Morir cayendo de rodillas (antes del ragdoll),Pending,Art/Export/Animations/Reactions/A_React_Death_Kneel.fbx,,,False,False,False,3,Normalmente ragdoll directo (P05)
+A_Police_Radio_Talk,Police,Policia (jugador),Hablar por la radio del hombro,Pending,Art/Export/Animations/Police/A_Police_Radio_Talk.fbx,,,False,False,False,1,Slot UpperBody
+A_Police_Command_Freeze,Police,Policia (jugador),Apuntar y ordenar detenerse (gesto con arma),Pending,Art/Export/Animations/Police/A_Police_Command_Freeze.fbx,,,False,False,False,1,Slot UpperBody
+A_Police_Signal_Stop,Police,Policia (jugador),Mano en alto: alto,Pending,Art/Export/Animations/Police/A_Police_Signal_Stop.fbx,,,False,False,False,2,Slot UpperBody
+A_Police_Signal_Backup,Police,Policia (jugador),Pedir apoyo con gesto al companero,Pending,Art/Export/Animations/Police/A_Police_Signal_Backup.fbx,,,False,False,False,2,Slot UpperBody
+A_Police_Traffic_Direct,Police,Policia (jugador),Dirigir el transito,Pending,Art/Export/Animations/Police/A_Police_Traffic_Direct.fbx,,,True,False,False,3,
+A_Police_Taser_Equip,Police,Policia (jugador),Sacar el taser,Pending,Art/Export/Animations/Police/A_Police_Taser_Equip.fbx,,,False,False,False,1,
+A_Police_Taser_Fire,Police,Policia (jugador),Disparar el taser,Pending,Art/Export/Animations/Police/A_Police_Taser_Fire.fbx,,,False,False,False,1,
+A_Police_Baton_Equip,Police,Policia (jugador),Sacar la tonfa,Pending,Art/Export/Animations/Police/A_Police_Baton_Equip.fbx,,,False,False,False,2,
+A_Police_Baton_Swing,Police,Policia (jugador),Golpe de tonfa,Pending,Art/Export/Animations/Police/A_Police_Baton_Swing.fbx,,,False,True,False,2,
+A_Police_Flashlight_Search,Police,Policia (jugador),Buscar con linterna (loop),Pending,Art/Export/Animations/Police/A_Police_Flashlight_Search.fbx,,,True,False,False,3,
+A_Police_Kick_Door,Police,Policia (jugador),Patear puerta para entrar (allanamiento de escondite),Pending,Art/Export/Animations/Police/A_Police_Kick_Door.fbx,,,False,True,False,1,Escondites (Hideout)
+A_Police_Breach_Ram,Police,Policia (jugador),Ariete contra puerta,Pending,Art/Export/Animations/Police/A_Police_Breach_Ram.fbx,,,False,True,False,2,Escondites
+A_Police_Spike_Strip_Throw,Police,Policia (jugador),Tirar cinta de clavos en la calle,Pending,Art/Export/Animations/Police/A_Police_Spike_Strip_Throw.fbx,,,False,False,False,2,
+A_Police_Car_Door_Cover,Police,Policia (jugador),Cubrirse detras de la puerta del patrullero apuntando,Pending,Art/Export/Animations/Police/A_Police_Car_Door_Cover.fbx,,,True,False,False,2,
+A_Police_Lean_On_Car,Police,Policia (jugador),Apoyado en el patrullero (idle),Pending,Art/Export/Animations/Police/A_Police_Lean_On_Car.fbx,,,True,False,False,3,
+A_Police_Megaphone,Police,Policia (jugador),Hablar por megafono,Pending,Art/Export/Animations/Police/A_Police_Megaphone.fbx,,,True,False,False,3,
+A_Police_Evidence_Collect,Police,Policia (jugador),Agacharse a recoger evidencia / botin confiscado,Pending,Art/Export/Animations/Police/A_Police_Evidence_Collect.fbx,,,False,True,False,2,Confiscar bolso de botin
+A_Police_Write_Ticket,Police,Policia (jugador),Escribir multa,Pending,Art/Export/Animations/Police/A_Police_Write_Ticket.fbx,,,True,False,False,3,
+A_Rob_Threaten_Counter,Robbery,Robos,Apuntar al cajero exigiendo el dinero,Pending,Art/Export/Animations/Robbery/A_Rob_Threaten_Counter.fbx,,,True,False,False,1,Slot UpperBody
+A_Rob_Clerk_HandsUp,Robbery,Robos,Cajero NPC con manos arriba asustado,Pending,Art/Export/Animations/Robbery/A_Rob_Clerk_HandsUp.fbx,,,True,False,False,1,
+A_Rob_Clerk_Fill_Register,Robbery,Robos,Cajero vacia la caja registradora,Pending,Art/Export/Animations/Robbery/A_Rob_Clerk_Fill_Register.fbx,,,True,False,False,1,
+A_Rob_Clerk_Alarm_Button,Robbery,Robos,Cajero aprieta la alarma a escondidas,Pending,Art/Export/Animations/Robbery/A_Rob_Clerk_Alarm_Button.fbx,,,False,False,False,2,
+A_Rob_Smash_Glass_Case,Robbery,Robos,Romper vitrina de joyeria,Pending,Art/Export/Animations/Robbery/A_Rob_Smash_Glass_Case.fbx,,,False,True,False,1,
+A_Rob_Grab_From_Case,Robbery,Robos,Agarrar joyas de la vitrina,Pending,Art/Export/Animations/Robbery/A_Rob_Grab_From_Case.fbx,,,True,False,False,1,
+A_Rob_Hack_Terminal_Loop,Robbery,Robos,Hackear terminal/teclado (loop),Pending,Art/Export/Animations/Robbery/A_Rob_Hack_Terminal_Loop.fbx,,,True,False,False,1,
+A_Rob_Drill_Vault_Loop,Robbery,Robos,Taladrar puerta de boveda (loop),Pending,Art/Export/Animations/Robbery/A_Rob_Drill_Vault_Loop.fbx,,,True,False,False,2,
+A_Rob_Plant_Explosive,Robbery,Robos,Colocar carga explosiva en pared/puerta,Pending,Art/Export/Animations/Robbery/A_Rob_Plant_Explosive.fbx,,,False,True,False,2,
+A_Rob_Crowbar_Door,Robbery,Robos,Forzar puerta con barreta,Pending,Art/Export/Animations/Robbery/A_Rob_Crowbar_Door.fbx,,,False,True,False,2,
+A_Rob_Lockpick_Loop,Robbery,Robos,Ganzua en cerradura (loop),Pending,Art/Export/Animations/Robbery/A_Rob_Lockpick_Loop.fbx,,,True,False,False,1,
+A_Rob_ATM_Hack,Robbery,Robos,Hackear cajero automatico,Pending,Art/Export/Animations/Robbery/A_Rob_ATM_Hack.fbx,,,True,False,False,2,
+A_Rob_Mugging_Threaten,Robbery,Robos,Asaltar a peaton amenazando,Pending,Art/Export/Animations/Robbery/A_Rob_Mugging_Threaten.fbx,,,True,False,False,2,
+A_Rob_Victim_Give_Wallet,Robbery,Robos,Victima entrega la billetera,Pending,Art/Export/Animations/Robbery/A_Rob_Victim_Give_Wallet.fbx,,,False,False,False,2,
+A_Rob_Cut_Fence,Robbery,Robos,Cortar reja con cortafrio,Pending,Art/Export/Animations/Robbery/A_Rob_Cut_Fence.fbx,,,True,False,False,3,
+A_Rob_Disable_Camera,Robbery,Robos,Desactivar camara de seguridad (alcanzar y tirar cables),Pending,Art/Export/Animations/Robbery/A_Rob_Disable_Camera.fbx,,,False,False,False,3,
+A_Rob_Window_Climb_In,Robbery,Robos,Entrar por una ventana,Pending,Art/Export/Animations/Robbery/A_Rob_Window_Climb_In.fbx,,,False,True,False,2,
+A_Rob_Put_On_Mask,Robbery,Robos,Ponerse la mascara antes del golpe,Pending,Art/Export/Animations/Robbery/A_Rob_Put_On_Mask.fbx,,,False,False,False,2,Slot UpperBody
+A_Rob_Signal_Go,Robbery,Robos,Gesto a la banda: vamos,Pending,Art/Export/Animations/Robbery/A_Rob_Signal_Go.fbx,,,False,False,False,2,Slot UpperBody
+A_Loot_Bag_Back_Overlay,Loot,Botin fisico (bolsos),Bolso de botin cargado en la espalda: pose de torso/brazos,Pending,Art/Export/Animations/Loot/A_Loot_Bag_Back_Overlay.fbx,,,True,False,False,1,Capa superior sobre locomocion
+A_Loot_Bag_Back_Heavy_Walk,Loot,Botin fisico (bolsos),Caminar encorvado con bolso pesado,Pending,Art/Export/Animations/Loot/A_Loot_Bag_Back_Heavy_Walk.fbx,,,True,True,False,1,Bolso pesado reduce velocidad
+A_Loot_Bag_Put_On_Back,Loot,Botin fisico (bolsos),Colgarse el bolso a la espalda,Pending,Art/Export/Animations/Loot/A_Loot_Bag_Put_On_Back.fbx,,,False,False,False,1,Slot UpperBody
+A_Loot_Bag_Take_Off_Back,Loot,Botin fisico (bolsos),Sacarse el bolso de la espalda,Pending,Art/Export/Animations/Loot/A_Loot_Bag_Take_Off_Back.fbx,,,False,False,False,1,Slot UpperBody
+A_Loot_Bag_Drop,Loot,Botin fisico (bolsos),Soltar el bolso al piso,Pending,Art/Export/Animations/Loot/A_Loot_Bag_Drop.fbx,,,False,False,False,1,
+A_Loot_Bag_Pickup_Ground,Loot,Botin fisico (bolsos),Levantar bolso del piso y cargarlo,Pending,Art/Export/Animations/Loot/A_Loot_Bag_Pickup_Ground.fbx,,,False,True,False,1,
+A_Loot_Bag_Throw,Loot,Botin fisico (bolsos),Lanzar el bolso a un companero,Pending,Art/Export/Animations/Loot/A_Loot_Bag_Throw.fbx,,,False,False,False,2,
+A_Loot_Bag_Catch,Loot,Botin fisico (bolsos),Atrapar un bolso en el aire,Pending,Art/Export/Animations/Loot/A_Loot_Bag_Catch.fbx,,,False,False,False,2,
+A_Loot_Bag_Hand_Carry,Loot,Botin fisico (bolsos),Llevar el bolso de la manija con una mano,Pending,Art/Export/Animations/Loot/A_Loot_Bag_Hand_Carry.fbx,,,True,False,False,2,Capa superior
+A_Loot_Bag_Snatch,Loot,Botin fisico (bolsos),Arrebatar el bolso a otro jugador,Pending,Art/Export/Animations/Loot/A_Loot_Bag_Snatch.fbx,,,False,True,False,1,Robo de botin entre jugadores
+A_Loot_Bag_Snatched_Victim,Loot,Botin fisico (bolsos),Reaccion al ser despojado del bolso,Pending,Art/Export/Animations/Loot/A_Loot_Bag_Snatched_Victim.fbx,,,False,False,False,2,
+A_Loot_Cash_Stuff_Start,Loot,Botin fisico (bolsos),Abrir el bolso para meter dinero,Pending,Art/Export/Animations/Loot/A_Loot_Cash_Stuff_Start.fbx,,,False,False,False,1,
+A_Loot_Cash_Stuff_Loop,Loot,Botin fisico (bolsos),Meter fajos de dinero al bolso (loop),Pending,Art/Export/Animations/Loot/A_Loot_Cash_Stuff_Loop.fbx,,,True,False,False,1,
+A_Loot_Cash_Stuff_End,Loot,Botin fisico (bolsos),Cerrar el bolso,Pending,Art/Export/Animations/Loot/A_Loot_Cash_Stuff_End.fbx,,,False,False,False,1,
+A_Loot_Grab_Cash_Stack,Loot,Botin fisico (bolsos),Agarrar una pila de billetes de una mesa,Pending,Art/Export/Animations/Loot/A_Loot_Grab_Cash_Stack.fbx,,,False,False,False,2,
+A_Loot_Grab_Gold_Bar,Loot,Botin fisico (bolsos),Levantar lingote pesado y meterlo al bolso,Pending,Art/Export/Animations/Loot/A_Loot_Grab_Gold_Bar.fbx,,,False,False,False,2,
+A_Loot_Trunk_Load,Loot,Botin fisico (bolsos),Cargar bolso en el baul,Pending,Art/Export/Animations/Loot/A_Loot_Trunk_Load.fbx,,,False,True,False,1,
+A_Loot_Deposit_Stash,Loot,Botin fisico (bolsos),Depositar botin en el escondite,Pending,Art/Export/Animations/Loot/A_Loot_Deposit_Stash.fbx,,,False,True,False,1,
+A_Loot_Safe_Crack_Enter,Loot,Caja fuerte,Agacharse frente a la caja fuerte,Pending,Art/Export/Animations/Loot/A_Loot_Safe_Crack_Enter.fbx,,,False,True,False,1,
+A_Loot_Safe_Crack_Dial_Loop,Loot,Caja fuerte,Girar el dial escuchando (loop),Pending,Art/Export/Animations/Loot/A_Loot_Safe_Crack_Dial_Loop.fbx,,,True,False,False,1,
+A_Loot_Safe_Open_Door,Loot,Caja fuerte,Abrir la puerta de la caja fuerte,Pending,Art/Export/Animations/Loot/A_Loot_Safe_Open_Door.fbx,,,False,False,False,1,Sincronizar con animacion de la puerta
+A_Loot_Safe_Crack_Exit,Loot,Caja fuerte,Levantarse de la caja fuerte,Pending,Art/Export/Animations/Loot/A_Loot_Safe_Crack_Exit.fbx,,,False,True,False,2,
+A_Loot_Safe_Kick_Fail,Loot,Caja fuerte,Golpear la caja fuerte frustrado,Pending,Art/Export/Animations/Loot/A_Loot_Safe_Kick_Fail.fbx,,,False,False,False,3,
+A_Arrest_Surrender_HandsUp_Enter,Arrest,Rendirse,Levantar las manos,Pending,Art/Export/Animations/Arrest/A_Arrest_Surrender_HandsUp_Enter.fbx,,,False,False,False,1,
+A_Arrest_Surrender_HandsUp_Idle,Arrest,Rendirse,Manos arriba quieto,Pending,Art/Export/Animations/Arrest/A_Arrest_Surrender_HandsUp_Idle.fbx,,,True,False,False,1,
+A_Arrest_Surrender_HandsUp_Walk,Arrest,Rendirse,Caminar con manos arriba,Pending,Art/Export/Animations/Arrest/A_Arrest_Surrender_HandsUp_Walk.fbx,,,True,True,False,2,Capa superior sobre Walk
+A_Arrest_Surrender_Kneel_Enter,Arrest,Rendirse,Arrodillarse con manos en la nuca,Pending,Art/Export/Animations/Arrest/A_Arrest_Surrender_Kneel_Enter.fbx,,,False,True,False,1,
+A_Arrest_Surrender_Kneel_Idle,Arrest,Rendirse,Arrodillado manos en la nuca,Pending,Art/Export/Animations/Arrest/A_Arrest_Surrender_Kneel_Idle.fbx,,,True,False,False,1,
+A_Arrest_Surrender_Prone_Enter,Arrest,Rendirse,Tirarse boca abajo manos a la vista,Pending,Art/Export/Animations/Arrest/A_Arrest_Surrender_Prone_Enter.fbx,,,False,True,False,2,
+A_Arrest_Surrender_Prone_Idle,Arrest,Rendirse,Boca abajo rendido,Pending,Art/Export/Animations/Arrest/A_Arrest_Surrender_Prone_Idle.fbx,,,True,False,False,2,
+A_Arrest_Surrender_Fake_Draw,Arrest,Rendirse,Fingir rendirse y sacar el arma,Pending,Art/Export/Animations/Arrest/A_Arrest_Surrender_Fake_Draw.fbx,,,False,False,False,3,Sandbox: traicion
+A_Arrest_Cuff_Standing_Officer,Arrest,Esposar (pares sincronizados policia/sospechoso),Policia esposa a sospechoso de pie,Pending,Art/Export/Animations/Arrest/A_Arrest_Cuff_Standing_Officer.fbx,,,False,True,False,1,Par con A_Arrest_Cuff_Standing_Suspect; warp al sospechoso
+A_Arrest_Cuff_Standing_Suspect,Arrest,Esposar (pares sincronizados policia/sospechoso),Sospechoso es esposado de pie,Pending,Art/Export/Animations/Arrest/A_Arrest_Cuff_Standing_Suspect.fbx,,,False,True,False,1,Par con A_Arrest_Cuff_Standing_Officer
+A_Arrest_Cuff_Kneel_Officer,Arrest,Esposar (pares sincronizados policia/sospechoso),Policia esposa a sospechoso arrodillado,Pending,Art/Export/Animations/Arrest/A_Arrest_Cuff_Kneel_Officer.fbx,,,False,True,False,1,Par con A_Arrest_Cuff_Kneel_Suspect; warp al sospechoso
+A_Arrest_Cuff_Kneel_Suspect,Arrest,Esposar (pares sincronizados policia/sospechoso),Sospechoso es esposado arrodillado,Pending,Art/Export/Animations/Arrest/A_Arrest_Cuff_Kneel_Suspect.fbx,,,False,True,False,1,Par con A_Arrest_Cuff_Kneel_Officer
+A_Arrest_Cuff_Prone_Officer,Arrest,Esposar (pares sincronizados policia/sospechoso),Policia esposa a sospechoso boca abajo,Pending,Art/Export/Animations/Arrest/A_Arrest_Cuff_Prone_Officer.fbx,,,False,True,False,2,Par con A_Arrest_Cuff_Prone_Suspect; warp al sospechoso
+A_Arrest_Cuff_Prone_Suspect,Arrest,Esposar (pares sincronizados policia/sospechoso),Sospechoso es esposado boca abajo,Pending,Art/Export/Animations/Arrest/A_Arrest_Cuff_Prone_Suspect.fbx,,,False,True,False,2,Par con A_Arrest_Cuff_Prone_Officer
+A_Arrest_Frisk_Officer,Arrest,Esposar (pares sincronizados policia/sospechoso),Cachear al sospechoso,Pending,Art/Export/Animations/Arrest/A_Arrest_Frisk_Officer.fbx,,,False,True,False,2,Par con A_Arrest_Frisk_Suspect
+A_Arrest_Frisk_Suspect,Arrest,Esposar (pares sincronizados policia/sospechoso),Ser cacheado,Pending,Art/Export/Animations/Arrest/A_Arrest_Frisk_Suspect.fbx,,,False,True,False,2,
+A_Arrest_Tackle_Officer,Arrest,Esposar (pares sincronizados policia/sospechoso),Placaje corriendo para detener,Pending,Art/Export/Animations/Arrest/A_Arrest_Tackle_Officer.fbx,,,False,True,False,1,Par con A_Arrest_Tackle_Suspect
+A_Arrest_Tackle_Suspect,Arrest,Esposar (pares sincronizados policia/sospechoso),Ser derribado por placaje,Pending,Art/Export/Animations/Arrest/A_Arrest_Tackle_Suspect.fbx,,,False,True,False,1,
+A_Arrest_Cuffed_Idle,Arrest,Esposado,De pie con manos esposadas atras,Pending,Art/Export/Animations/Arrest/A_Arrest_Cuffed_Idle.fbx,,,True,False,False,1,
+A_Arrest_Cuffed_Walk,Arrest,Esposado,Caminar esposado,Pending,Art/Export/Animations/Arrest/A_Arrest_Cuffed_Walk.fbx,,,True,True,False,1,Capa superior sobre Walk
+A_Arrest_Escort_Officer_Walk,Arrest,Esposado,Policia lleva al detenido del brazo,Pending,Art/Export/Animations/Arrest/A_Arrest_Escort_Officer_Walk.fbx,,,True,True,False,1,Par con A_Arrest_Escort_Suspect_Walk
+A_Arrest_Escort_Suspect_Walk,Arrest,Esposado,Detenido llevado del brazo,Pending,Art/Export/Animations/Arrest/A_Arrest_Escort_Suspect_Walk.fbx,,,True,True,False,1,
+A_Arrest_Put_In_Car_Officer,Arrest,Esposado,Meter al detenido al patrullero (mano en la cabeza),Pending,Art/Export/Animations/Arrest/A_Arrest_Put_In_Car_Officer.fbx,,,False,True,False,1,Par con A_Arrest_Put_In_Car_Suspect
+A_Arrest_Put_In_Car_Suspect,Arrest,Esposado,Ser metido al patrullero,Pending,Art/Export/Animations/Arrest/A_Arrest_Put_In_Car_Suspect.fbx,,,False,True,False,1,
+A_Arrest_Cuffed_Seated_Car,Arrest,Esposado,Esposado sentado atras del patrullero,Pending,Art/Export/Animations/Arrest/A_Arrest_Cuffed_Seated_Car.fbx,,,True,False,False,2,
+A_Arrest_Break_Free,Arrest,Esposado,Forcejear y soltarse del policia,Pending,Art/Export/Animations/Arrest/A_Arrest_Break_Free.fbx,,,False,True,False,2,Minijuego de escape
+A_Arrest_Uncuff_Helper,Arrest,Esposado,Companero de banda quita las esposas (ganzua),Pending,Art/Export/Animations/Arrest/A_Arrest_Uncuff_Helper.fbx,,,True,False,False,2,Par con A_Arrest_Uncuff_Suspect
+A_Arrest_Uncuff_Suspect,Arrest,Esposado,Liberarse las manos y frotarse las munecas,Pending,Art/Export/Animations/Arrest/A_Arrest_Uncuff_Suspect.fbx,,,False,False,False,2,
+A_Arrest_Cuffed_Run,Arrest,Esposado,Huir corriendo esposado,Pending,Art/Export/Animations/Arrest/A_Arrest_Cuffed_Run.fbx,,,True,True,False,3,
+A_Hideout_Build_Hammer_Loop,Hideout,Escondite: construir y colocar,Martillar para construir (loop),Pending,Art/Export/Animations/Hideout/A_Hideout_Build_Hammer_Loop.fbx,,,True,False,False,1,
+A_Hideout_Place_Floor,Hideout,Escondite: construir y colocar,Colocar objeto en el piso,Pending,Art/Export/Animations/Hideout/A_Hideout_Place_Floor.fbx,,,False,False,False,1,
+A_Hideout_Place_Wall,Hideout,Escondite: construir y colocar,Colgar/colocar objeto en la pared,Pending,Art/Export/Animations/Hideout/A_Hideout_Place_Wall.fbx,,,False,False,False,1,
+A_Hideout_Place_Table,Hideout,Escondite: construir y colocar,Apoyar objeto sobre una mesa,Pending,Art/Export/Animations/Hideout/A_Hideout_Place_Table.fbx,,,False,False,False,2,
+A_Hideout_Carry_Box_Overlay,Hideout,Escondite: construir y colocar,Cargar caja con ambos brazos (pose),Pending,Art/Export/Animations/Hideout/A_Hideout_Carry_Box_Overlay.fbx,,,True,False,False,1,Capa superior sobre locomocion
+A_Hideout_Pickup_Box,Hideout,Escondite: construir y colocar,Levantar caja del piso,Pending,Art/Export/Animations/Hideout/A_Hideout_Pickup_Box.fbx,,,False,True,False,1,
+A_Hideout_Putdown_Box,Hideout,Escondite: construir y colocar,Dejar caja en el piso,Pending,Art/Export/Animations/Hideout/A_Hideout_Putdown_Box.fbx,,,False,True,False,1,
+A_Hideout_Drill_Wall_Loop,Hideout,Escondite: construir y colocar,Taladrar pared (loop),Pending,Art/Export/Animations/Hideout/A_Hideout_Drill_Wall_Loop.fbx,,,True,False,False,2,
+A_Hideout_Saw_Loop,Hideout,Escondite: construir y colocar,Serruchar madera (loop),Pending,Art/Export/Animations/Hideout/A_Hideout_Saw_Loop.fbx,,,True,False,False,3,
+A_Hideout_Weld_Loop,Hideout,Escondite: construir y colocar,Soldar (loop),Pending,Art/Export/Animations/Hideout/A_Hideout_Weld_Loop.fbx,,,True,False,False,3,
+A_Hideout_Barricade_Door,Hideout,Escondite: construir y colocar,Trabar la puerta con una tabla/mueble,Pending,Art/Export/Animations/Hideout/A_Hideout_Barricade_Door.fbx,,,False,True,False,2,
+A_Hideout_Demolish_Kick,Hideout,Escondite: construir y colocar,Desarmar/derribar un objeto colocado,Pending,Art/Export/Animations/Hideout/A_Hideout_Demolish_Kick.fbx,,,False,False,False,2,
+A_Hideout_Paint_Roller,Hideout,Escondite: construir y colocar,Pintar pared con rodillo (loop),Pending,Art/Export/Animations/Hideout/A_Hideout_Paint_Roller.fbx,,,True,False,False,3,
+A_Hideout_Workbench_Enter,Hideout,Escondite: banco de trabajo y uso,Acercarse y apoyarse en el banco de trabajo,Pending,Art/Export/Animations/Hideout/A_Hideout_Workbench_Enter.fbx,,,False,True,False,1,
+A_Hideout_Workbench_Loop,Hideout,Escondite: banco de trabajo y uso,Trabajar en el banco (armar/modificar armas),Pending,Art/Export/Animations/Hideout/A_Hideout_Workbench_Loop.fbx,,,True,False,False,1,
+A_Hideout_Workbench_Exit,Hideout,Escondite: banco de trabajo y uso,Dejar el banco de trabajo,Pending,Art/Export/Animations/Hideout/A_Hideout_Workbench_Exit.fbx,,,False,True,False,1,
+A_Hideout_Count_Money_Loop,Hideout,Escondite: banco de trabajo y uso,Contar dinero en la mesa (loop),Pending,Art/Export/Animations/Hideout/A_Hideout_Count_Money_Loop.fbx,,,True,False,False,2,
+A_Hideout_Stash_Open,Hideout,Escondite: banco de trabajo y uso,Abrir cofre/escondite de botin,Pending,Art/Export/Animations/Hideout/A_Hideout_Stash_Open.fbx,,,False,False,False,1,
+A_Hideout_Stash_Close,Hideout,Escondite: banco de trabajo y uso,Cerrar cofre/escondite,Pending,Art/Export/Animations/Hideout/A_Hideout_Stash_Close.fbx,,,False,False,False,1,
+A_Hideout_Locker_Store,Hideout,Escondite: banco de trabajo y uso,Guardar objeto en un locker,Pending,Art/Export/Animations/Hideout/A_Hideout_Locker_Store.fbx,,,False,False,False,2,
+A_Hideout_Sit_Couch_Enter,Hideout,Escondite: banco de trabajo y uso,Sentarse en el sillon,Pending,Art/Export/Animations/Hideout/A_Hideout_Sit_Couch_Enter.fbx,,,False,True,False,3,
+A_Hideout_Sit_Couch_Idle,Hideout,Escondite: banco de trabajo y uso,Sentado en el sillon,Pending,Art/Export/Animations/Hideout/A_Hideout_Sit_Couch_Idle.fbx,,,True,False,False,3,
+A_Hideout_Sit_Couch_Exit,Hideout,Escondite: banco de trabajo y uso,Levantarse del sillon,Pending,Art/Export/Animations/Hideout/A_Hideout_Sit_Couch_Exit.fbx,,,False,True,False,3,
+A_Hideout_Plan_Map_Table,Hideout,Escondite: banco de trabajo y uso,Planear el golpe inclinado sobre un mapa,Pending,Art/Export/Animations/Hideout/A_Hideout_Plan_Map_Table.fbx,,,True,False,False,2,
+A_Gang_Sign_1,Gang,Gestos de banda,Sena de manos de banda 1 (original),Pending,Art/Export/Animations/Gang/A_Gang_Sign_1.fbx,,,False,False,False,1,Slot UpperBody
+A_Gang_Sign_2,Gang,Gestos de banda,Sena de manos de banda 2 (original),Pending,Art/Export/Animations/Gang/A_Gang_Sign_2.fbx,,,False,False,False,2,Slot UpperBody
+A_Gang_Sign_3,Gang,Gestos de banda,Sena de manos de banda 3 (original),Pending,Art/Export/Animations/Gang/A_Gang_Sign_3.fbx,,,False,False,False,3,Slot UpperBody
+A_Gang_Salute_Chest_Tap,Gang,Gestos de banda,Saludo de lealtad: golpe en el pecho,Pending,Art/Export/Animations/Gang/A_Gang_Salute_Chest_Tap.fbx,,,False,False,False,1,Slot UpperBody
+A_Gang_Greet_Dap_A,Gang,Gestos de banda,Saludo de mano y abrazo (iniciador),Pending,Art/Export/Animations/Gang/A_Gang_Greet_Dap_A.fbx,,,False,False,False,1,Par con A_Gang_Greet_Dap_B
+A_Gang_Greet_Dap_B,Gang,Gestos de banda,Saludo de mano y abrazo (receptor),Pending,Art/Export/Animations/Gang/A_Gang_Greet_Dap_B.fbx,,,False,False,False,1,
+A_Gang_Taunt,Gang,Gestos de banda,Provocar a banda rival,Pending,Art/Export/Animations/Gang/A_Gang_Taunt.fbx,,,False,False,False,2,
+A_Gang_Intimidate_Knuckles,Gang,Gestos de banda,Intimidar haciendo crujir los nudillos,Pending,Art/Export/Animations/Gang/A_Gang_Intimidate_Knuckles.fbx,,,False,False,False,2,
+A_Gang_Celebrate,Gang,Gestos de banda,Celebrar un golpe exitoso,Pending,Art/Export/Animations/Gang/A_Gang_Celebrate.fbx,,,False,False,False,2,
+A_Gang_Victory_Pose,Gang,Gestos de banda,Pose de victoria (fin de temporada/territorio),Pending,Art/Export/Animations/Gang/A_Gang_Victory_Pose.fbx,,,False,False,False,3,
+A_Gang_Wave_Over,Gang,Gestos de banda,Llamar a la banda: vengan,Pending,Art/Export/Animations/Gang/A_Gang_Wave_Over.fbx,,,False,False,False,1,Slot UpperBody
+A_Gang_Point_Target,Gang,Gestos de banda,Senalar objetivo a la banda,Pending,Art/Export/Animations/Gang/A_Gang_Point_Target.fbx,,,False,False,False,1,Slot UpperBody
+A_Gang_Halt_Fist,Gang,Gestos de banda,Puno en alto: alto tactico,Pending,Art/Export/Animations/Gang/A_Gang_Halt_Fist.fbx,,,False,False,False,2,Slot UpperBody
+A_Gang_Recruit_Invite,Gang,Gestos de banda,Gesto de invitar a unirse a la banda,Pending,Art/Export/Animations/Gang/A_Gang_Recruit_Invite.fbx,,,False,False,False,2,
+A_Gang_Spray_Tag_Loop,Gang,Gestos de banda,Pintar grafiti de la banda (loop),Pending,Art/Export/Animations/Gang/A_Gang_Spray_Tag_Loop.fbx,,,True,False,False,2,Marcar territorio
+A_Gang_Lean_Wall_Idle,Gang,Gestos de banda,Apoyado en la pared con la banda,Pending,Art/Export/Animations/Gang/A_Gang_Lean_Wall_Idle.fbx,,,True,False,False,3,
+A_Gang_Squat_Idle,Gang,Gestos de banda,En cuclillas charlando,Pending,Art/Export/Animations/Gang/A_Gang_Squat_Idle.fbx,,,True,False,False,3,
+A_Ped_Idle_Stand_Var1,Pedestrian,Peatones NPC,Peaton parado esperando,Pending,Art/Export/Animations/Pedestrian/A_Ped_Idle_Stand_Var1.fbx,,,True,False,False,1,
+A_Ped_Idle_Stand_Var2,Pedestrian,Peatones NPC,Peaton parado brazos cruzados,Pending,Art/Export/Animations/Pedestrian/A_Ped_Idle_Stand_Var2.fbx,,,True,False,False,2,
+A_Ped_Idle_Check_Watch,Pedestrian,Peatones NPC,Mirar el reloj impaciente,Pending,Art/Export/Animations/Pedestrian/A_Ped_Idle_Check_Watch.fbx,,,False,False,False,3,
+A_Ped_Walk_Casual,Pedestrian,Peatones NPC,Caminar relajado,Pending,Art/Export/Animations/Pedestrian/A_Ped_Walk_Casual.fbx,,,True,True,False,1,
+A_Ped_Walk_Hurried,Pedestrian,Peatones NPC,Caminar apurado,Pending,Art/Export/Animations/Pedestrian/A_Ped_Walk_Hurried.fbx,,,True,True,False,2,
+A_Ped_Walk_Elderly,Pedestrian,Peatones NPC,Caminar anciano,Pending,Art/Export/Animations/Pedestrian/A_Ped_Walk_Elderly.fbx,,,True,True,False,3,
+A_Ped_Walk_Shopping_Bags,Pedestrian,Peatones NPC,Caminar con bolsas de compras,Pending,Art/Export/Animations/Pedestrian/A_Ped_Walk_Shopping_Bags.fbx,,,True,True,False,3,
+A_Ped_Jog_Fitness,Pedestrian,Peatones NPC,Trotar haciendo ejercicio,Pending,Art/Export/Animations/Pedestrian/A_Ped_Jog_Fitness.fbx,,,True,True,False,3,
+A_Ped_Sit_Bench_Enter,Pedestrian,Peatones NPC,Sentarse en un banco,Pending,Art/Export/Animations/Pedestrian/A_Ped_Sit_Bench_Enter.fbx,,,False,True,False,2,
+A_Ped_Sit_Bench_Idle,Pedestrian,Peatones NPC,Sentado en un banco,Pending,Art/Export/Animations/Pedestrian/A_Ped_Sit_Bench_Idle.fbx,,,True,False,False,2,
+A_Ped_Sit_Bench_Exit,Pedestrian,Peatones NPC,Levantarse del banco,Pending,Art/Export/Animations/Pedestrian/A_Ped_Sit_Bench_Exit.fbx,,,False,True,False,2,
+A_Ped_Lean_Wall,Pedestrian,Peatones NPC,Apoyado en la pared,Pending,Art/Export/Animations/Pedestrian/A_Ped_Lean_Wall.fbx,,,True,False,False,2,
+A_Ped_Drink_Coffee,Pedestrian,Peatones NPC,Tomar cafe parado,Pending,Art/Export/Animations/Pedestrian/A_Ped_Drink_Coffee.fbx,,,True,False,False,3,
+A_Ped_Smoke_Idle,Pedestrian,Peatones NPC,Fumar parado,Pending,Art/Export/Animations/Pedestrian/A_Ped_Smoke_Idle.fbx,,,True,False,False,3,
+A_Ped_Hail_Taxi,Pedestrian,Peatones NPC,Llamar un taxi,Pending,Art/Export/Animations/Pedestrian/A_Ped_Hail_Taxi.fbx,,,False,False,False,3,
+A_Ped_Browse_Window,Pedestrian,Peatones NPC,Mirar vidriera,Pending,Art/Export/Animations/Pedestrian/A_Ped_Browse_Window.fbx,,,True,False,False,3,
+A_Ped_Sweep_Street,Pedestrian,Peatones NPC,Barrer la vereda,Pending,Art/Export/Animations/Pedestrian/A_Ped_Sweep_Street.fbx,,,True,False,False,3,
+A_Ped_Vendor_Stand,Pedestrian,Peatones NPC,Vendedor ambulante atendiendo,Pending,Art/Export/Animations/Pedestrian/A_Ped_Vendor_Stand.fbx,,,True,False,False,3,
+A_Ped_Flee_Run,Pedestrian,Peatones: panico,Huir corriendo en panico,Pending,Art/Export/Animations/Pedestrian/A_Ped_Flee_Run.fbx,,,True,True,False,1,
+A_Ped_Flee_Start,Pedestrian,Peatones: panico,Sobresaltarse y salir corriendo,Pending,Art/Export/Animations/Pedestrian/A_Ped_Flee_Start.fbx,,,False,True,False,1,
+A_Ped_Cower_Crouch,Pedestrian,Peatones: panico,Agacharse cubriendose la cabeza,Pending,Art/Export/Animations/Pedestrian/A_Ped_Cower_Crouch.fbx,,,True,False,False,1,
+A_Ped_HandsUp_Scared,Pedestrian,Peatones: panico,Manos arriba asustado (NPC amenazado),Pending,Art/Export/Animations/Pedestrian/A_Ped_HandsUp_Scared.fbx,,,True,False,False,1,
+A_Ped_Call_Police_Phone,Pedestrian,Peatones: panico,Llamar a la policia por telefono asustado,Pending,Art/Export/Animations/Pedestrian/A_Ped_Call_Police_Phone.fbx,,,True,False,False,2,Puede subir el nivel de busqueda
+A_Ped_Trip_Fall,Pedestrian,Peatones: panico,Tropezar y caer al huir,Pending,Art/Export/Animations/Pedestrian/A_Ped_Trip_Fall.fbx,,,False,True,False,3,
+A_Ped_Look_Around_Scared,Pedestrian,Peatones: panico,Mirar alrededor nervioso,Pending,Art/Export/Animations/Pedestrian/A_Ped_Look_Around_Scared.fbx,,,True,False,False,2,
+A_Social_Wave,Social,Emotes sociales,Saludar con la mano,Pending,Art/Export/Animations/Social/A_Social_Wave.fbx,,,False,False,False,1,P14 gesto procedural; Slot UpperBody
+A_Social_Point,Social,Emotes sociales,Senalar,Pending,Art/Export/Animations/Social/A_Social_Point.fbx,,,False,False,False,1,P14 gesto procedural; Slot UpperBody
+A_Social_Shrug,Social,Emotes sociales,Encogerse de hombros,Pending,Art/Export/Animations/Social/A_Social_Shrug.fbx,,,False,False,False,1,P14 gesto procedural; Slot UpperBody
+A_Social_Thumbs_Up,Social,Emotes sociales,Pulgar arriba,Pending,Art/Export/Animations/Social/A_Social_Thumbs_Up.fbx,,,False,False,False,2,Slot UpperBody
+A_Social_Clap,Social,Emotes sociales,Aplaudir,Pending,Art/Export/Animations/Social/A_Social_Clap.fbx,,,True,False,False,2,Slot UpperBody
+A_Social_Facepalm,Social,Emotes sociales,Mano a la cara,Pending,Art/Export/Animations/Social/A_Social_Facepalm.fbx,,,False,False,False,3,Slot UpperBody
+A_Social_Laugh,Social,Emotes sociales,Reirse,Pending,Art/Export/Animations/Social/A_Social_Laugh.fbx,,,False,False,False,2,
+A_Social_Talk_Loop,Social,Emotes sociales,Hablar gesticulando (loop),Pending,Art/Export/Animations/Social/A_Social_Talk_Loop.fbx,,,True,False,False,1,Slot UpperBody
+A_Social_Listen_Nod,Social,Emotes sociales,Escuchar asintiendo,Pending,Art/Export/Animations/Social/A_Social_Listen_Nod.fbx,,,True,False,False,2,
+A_Social_Head_Shake_No,Social,Emotes sociales,Negar con la cabeza,Pending,Art/Export/Animations/Social/A_Social_Head_Shake_No.fbx,,,False,False,False,2,
+A_Social_Come_Here,Social,Emotes sociales,Hacer senia de vengan,Pending,Art/Export/Animations/Social/A_Social_Come_Here.fbx,,,False,False,False,2,Slot UpperBody
+A_Social_Salute,Social,Emotes sociales,Saludo militar,Pending,Art/Export/Animations/Social/A_Social_Salute.fbx,,,False,False,False,3,Slot UpperBody
+A_Social_Bow,Social,Emotes sociales,Reverencia,Pending,Art/Export/Animations/Social/A_Social_Bow.fbx,,,False,False,False,3,
+A_Social_Cheer,Social,Emotes sociales,Festejar con los brazos arriba,Pending,Art/Export/Animations/Social/A_Social_Cheer.fbx,,,False,False,False,2,
+A_Social_Angry_Rant,Social,Emotes sociales,Discutir enojado,Pending,Art/Export/Animations/Social/A_Social_Angry_Rant.fbx,,,True,False,False,2,
+A_Social_Rude_Gesture,Social,Emotes sociales,Gesto grosero generico,Pending,Art/Export/Animations/Social/A_Social_Rude_Gesture.fbx,,,False,False,False,3,Slot UpperBody
+A_Social_Cry,Social,Emotes sociales,Llorar,Pending,Art/Export/Animations/Social/A_Social_Cry.fbx,,,True,False,False,3,
+A_Social_Sit_Ground,Social,Emotes sociales,Sentarse en el piso,Pending,Art/Export/Animations/Social/A_Social_Sit_Ground.fbx,,,True,False,False,3,
+A_Social_Handshake_A,Social,Emotes sociales,Apreton de manos (iniciador),Pending,Art/Export/Animations/Social/A_Social_Handshake_A.fbx,,,False,False,False,2,Par con A_Social_Handshake_B
+A_Social_Handshake_B,Social,Emotes sociales,Apreton de manos (receptor),Pending,Art/Export/Animations/Social/A_Social_Handshake_B.fbx,,,False,False,False,2,
+A_Social_Hug_A,Social,Emotes sociales,Abrazo (iniciador),Pending,Art/Export/Animations/Social/A_Social_Hug_A.fbx,,,False,False,False,3,Par con A_Social_Hug_B
+A_Social_Hug_B,Social,Emotes sociales,Abrazo (receptor),Pending,Art/Export/Animations/Social/A_Social_Hug_B.fbx,,,False,False,False,3,
+A_Social_Dance_1,Social,Emotes sociales,Baile 1 (original),Pending,Art/Export/Animations/Social/A_Social_Dance_1.fbx,,,True,False,False,2,
+A_Social_Dance_2,Social,Emotes sociales,Baile 2 (original),Pending,Art/Export/Animations/Social/A_Social_Dance_2.fbx,,,True,False,False,3,
+A_Social_Dance_3,Social,Emotes sociales,Baile 3 (original),Pending,Art/Export/Animations/Social/A_Social_Dance_3.fbx,,,True,False,False,3,
+A_Phone_Take_Out,Phone,Telefono del jugador,Sacar el telefono del bolsillo,Pending,Art/Export/Animations/Phone/A_Phone_Take_Out.fbx,,,False,False,False,1,Slot UpperBody
+A_Phone_Put_Away,Phone,Telefono del jugador,Guardar el telefono,Pending,Art/Export/Animations/Phone/A_Phone_Put_Away.fbx,,,False,False,False,1,Slot UpperBody
+A_Phone_Text_Idle,Phone,Telefono del jugador,Escribir mensajes (loop),Pending,Art/Export/Animations/Phone/A_Phone_Text_Idle.fbx,,,True,False,False,1,P14 gesto procedural mirar telefono; Slot UpperBody
+A_Phone_Text_Walk_Overlay,Phone,Telefono del jugador,Mirar telefono caminando (capa superior),Pending,Art/Export/Animations/Phone/A_Phone_Text_Walk_Overlay.fbx,,,True,False,False,2,Slot UpperBody sobre Walk
+A_Phone_Call_Start,Phone,Telefono del jugador,Llevarse el telefono a la oreja,Pending,Art/Export/Animations/Phone/A_Phone_Call_Start.fbx,,,False,False,False,1,Slot UpperBody
+A_Phone_Call_Loop,Phone,Telefono del jugador,Hablar por telefono (loop),Pending,Art/Export/Animations/Phone/A_Phone_Call_Loop.fbx,,,True,False,False,1,Slot UpperBody
+A_Phone_Call_End,Phone,Telefono del jugador,Bajar el telefono,Pending,Art/Export/Animations/Phone/A_Phone_Call_End.fbx,,,False,False,False,1,Slot UpperBody
+A_Phone_Take_Photo,Phone,Telefono del jugador,Sacar una foto,Pending,Art/Export/Animations/Phone/A_Phone_Take_Photo.fbx,,,False,False,False,2,Slot UpperBody
+A_Phone_Selfie,Phone,Telefono del jugador,Selfie,Pending,Art/Export/Animations/Phone/A_Phone_Selfie.fbx,,,False,False,False,3,Slot UpperBody
+A_Phone_Map_Check,Phone,Telefono del jugador,Mirar el mapa en el telefono,Pending,Art/Export/Animations/Phone/A_Phone_Map_Check.fbx,,,True,False,False,2,Slot UpperBody
+A_Phone_Hack_Nearby,Phone,Telefono del jugador,Hackear dispositivo cercano con el telefono,Pending,Art/Export/Animations/Phone/A_Phone_Hack_Nearby.fbx,,,True,False,False,2,Robos: camaras/puertas

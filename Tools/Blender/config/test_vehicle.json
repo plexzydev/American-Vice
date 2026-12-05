@@ -1,0 +1,46 @@
+{
+  "_comment": [
+    "Auto de prueba original (generate_test_vehicle.py). Metros. El auto mira a +X (convencion de vehiculos en UE), izquierda = +Y.",
+    "Conductor del lado izquierdo (seat_fl). Los shape keys dmg_* se exportan como morph targets."
+  ],
+  "name": "SK_AV_TestCar",
+  "length": 4.4,
+  "width": 1.8,
+  "body_bottom": 0.3,
+  "body_top": 0.86,
+  "roof_height": 1.42,
+  "cabin_front": 0.85,
+  "cabin_rear": -1.1,
+  "cabin_inset": 0.1,
+  "roof_taper": 0.12,
+  "wheelbase": 2.65,
+  "track": 1.7,
+  "wheel_radius": 0.34,
+  "wheel_width": 0.22,
+  "wheel_segments": 20,
+  "hood_length": 1.2,
+  "trunk_length": 0.95,
+  "panel_thickness": 0.04,
+  "door_front": 0.82,
+  "door_rear": -0.3,
+  "door_bottom": 0.36,
+  "door_top": 1.28,
+  "door_thickness": 0.05,
+  "bumper_depth": 0.14,
+  "bumper_height": [0.28, 0.5],
+  "seat_x": -0.15,
+  "seat_y": 0.38,
+  "steering_wheel": {"x": 0.38, "z": 1.0, "radius": 0.19, "tilt_deg": 25},
+  "subdivisions": {"body": [12, 6, 4], "cabin": [8, 6, 3], "panel": [6, 6, 1], "door": [6, 1, 5], "bumper": [1, 6, 2]},
+  "damage": {
+    "front_depth": 0.35, "rear_depth": 0.3, "side_depth": 0.16, "roof_depth": 0.22,
+    "noise": 0.25
+  },
+  "materials": {
+    "body": [0.55, 0.08, 0.06, 1.0],
+    "glass": [0.15, 0.2, 0.25, 1.0],
+    "wheel": [0.05, 0.05, 0.05, 1.0],
+    "trim": [0.2, 0.2, 0.22, 1.0],
+    "interior": [0.35, 0.3, 0.25, 1.0]
+  }
+}

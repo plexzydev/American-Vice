@@ -1,0 +1,28 @@
+{
+  "_comment": "Convencion de nombres de BVH estilo CMU (Hips/LowerBack/Spine/Spine1/LeftUpLeg...). target <- source.",
+  "name": "bvh_cmu_style",
+  "strip_namespace": true,
+  "case_insensitive": true,
+  "mirror_replace": [["Left", "Right"], ["LThumb", "RThumb"]],
+  "root": null,
+  "pelvis": "Hips",
+  "bones": {
+    "pelvis": "Hips",
+    "spine_01": "LowerBack",
+    "spine_03": "Spine",
+    "spine_05": "Spine1",
+    "neck_01": "Neck",
+    "neck_02": "Neck1",
+    "head": "Head",
+    "clavicle_l": "LeftShoulder",
+    "upperarm_l": "LeftArm",
+    "lowerarm_l": "LeftForeArm",
+    "hand_l": "LeftHand",
+    "index_01_l": "LeftFingerBase",
+    "thumb_01_l": "LThumb",
+    "thigh_l": "LeftUpLeg",
+    "calf_l": "LeftLeg",
+    "foot_l": "LeftFoot",
+    "ball_l": "LeftToeBase"
+  }
+}

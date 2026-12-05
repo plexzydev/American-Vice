@@ -1,0 +1,46 @@
+{
+  "_comment": "Opciones de bpy.ops.export_scene.fbx por tipo de exportacion. Escala 1.0, Z arriba / -Y adelante, sin leaf bones, animacion horneada.",
+  "common": {
+    "global_scale": 1.0,
+    "apply_unit_scale": true,
+    "apply_scale_options": "FBX_SCALE_NONE",
+    "axis_forward": "-Y",
+    "axis_up": "Z",
+    "use_space_transform": true,
+    "bake_space_transform": false,
+    "add_leaf_bones": false,
+    "primary_bone_axis": "Y",
+    "secondary_bone_axis": "X",
+    "use_armature_deform_only": false,
+    "armature_nodetype": "NULL",
+    "use_custom_props": false,
+    "path_mode": "AUTO",
+    "embed_textures": false
+  },
+  "animation": {
+    "object_types": ["ARMATURE"],
+    "bake_anim": true,
+    "bake_anim_use_all_bones": true,
+    "bake_anim_use_nla_strips": false,
+    "bake_anim_use_all_actions": false,
+    "bake_anim_force_startend_keying": true,
+    "bake_anim_step": 1.0,
+    "bake_anim_simplify_factor": 0.0
+  },
+  "skeletal_mesh": {
+    "object_types": ["ARMATURE", "MESH"],
+    "bake_anim": false,
+    "mesh_smooth_type": "FACE",
+    "use_mesh_modifiers": true,
+    "use_tspace": false,
+    "use_triangles": false
+  },
+  "vehicle": {
+    "object_types": ["ARMATURE", "MESH"],
+    "bake_anim": false,
+    "mesh_smooth_type": "FACE",
+    "use_mesh_modifiers": true,
+    "use_tspace": false,
+    "use_triangles": false
+  }
+}

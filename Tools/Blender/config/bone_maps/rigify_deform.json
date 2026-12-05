@@ -1,0 +1,31 @@
+{
+  "_comment": "Huesos DEF- de un rig Rigify (meta-rig humano). target <- source.",
+  "name": "rigify_deform",
+  "strip_namespace": false,
+  "case_insensitive": false,
+  "mirror_replace": [[".L", ".R"]],
+  "root": "root",
+  "pelvis": "DEF-spine",
+  "bones": {
+    "pelvis": "DEF-spine",
+    "spine_01": "DEF-spine.001",
+    "spine_03": "DEF-spine.002",
+    "spine_05": "DEF-spine.003",
+    "neck_01": "DEF-spine.004",
+    "neck_02": "DEF-spine.005",
+    "head": "DEF-spine.006",
+    "clavicle_l": "DEF-shoulder.L",
+    "upperarm_l": "DEF-upper_arm.L",
+    "lowerarm_l": "DEF-forearm.L",
+    "hand_l": "DEF-hand.L",
+    "thumb_01_l": "DEF-thumb.01.L", "thumb_02_l": "DEF-thumb.02.L", "thumb_03_l": "DEF-thumb.03.L",
+    "index_01_l": "DEF-f_index.01.L", "index_02_l": "DEF-f_index.02.L", "index_03_l": "DEF-f_index.03.L",
+    "middle_01_l": "DEF-f_middle.01.L", "middle_02_l": "DEF-f_middle.02.L", "middle_03_l": "DEF-f_middle.03.L",
+    "ring_01_l": "DEF-f_ring.01.L", "ring_02_l": "DEF-f_ring.02.L", "ring_03_l": "DEF-f_ring.03.L",
+    "pinky_01_l": "DEF-f_pinky.01.L", "pinky_02_l": "DEF-f_pinky.02.L", "pinky_03_l": "DEF-f_pinky.03.L",
+    "thigh_l": "DEF-thigh.L",
+    "calf_l": "DEF-shin.L",
+    "foot_l": "DEF-foot.L",
+    "ball_l": "DEF-toe.L"
+  }
+}

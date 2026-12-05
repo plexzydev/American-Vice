@@ -1,0 +1,11 @@
+{
+  "_comment": "Rig fuente que ya usa nombres estilo Mannequin (otras proporciones u orientaciones de hueso). target <- source (mismo nombre).",
+  "name": "ue_names",
+  "strip_namespace": true,
+  "case_insensitive": true,
+  "mirror_replace": [["_l", "_r"]],
+  "root": "root",
+  "pelvis": "pelvis",
+  "identity": true,
+  "bones": {}
+}

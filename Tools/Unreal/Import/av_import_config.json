@@ -1,0 +1,61 @@
+{
+  "_comment": "American Vice P15 - configuracion del pipeline de importacion. Rutas de disco relativas a la raiz del proyecto; rutas /Game/ son de contenido.",
+
+  "export_root": "Art/Export",
+  "animations_export_root": "Art/Export/Animations",
+  "manifest": "Art/Export/manifest.json",
+  "catalog_csv": "Content/Data/AnimCatalog.csv",
+  "catalog_datatable": "/Game/Data/DT_AnimCatalog",
+
+  "animations_root": "/Game/AV/Animations",
+  "importer": "legacy",
+  "default_fps": 30,
+  "import_uniform_scale": 1.0,
+  "save_after_import": true,
+
+  "target_skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin",
+  "target_mesh": "/Game/Characters/Mannequins/Meshes/SKM_Manny_Simple",
+
+  "montages": {
+    "enabled": true,
+    "prefix": "AM_",
+    "strip_prefix": "A_",
+    "default_slot": "FullBody",
+    "skip_categories": [],
+    "skip_looping": true,
+    "skip_additive": true,
+    "category_slots": {
+      "Weapons": "UpperBody",
+      "Phone": "UpperBody"
+    }
+  },
+
+  "retarget": {
+    "enabled": false,
+    "source_animations_root": "/Game/AV/Animations/_Source",
+    "source_mesh_fbx": "Art/Export/Characters/SK_AV_Base.fbx",
+    "source_mesh": "/Game/AV/Animations/Retarget/SK_AV_Base",
+    "source_skeleton": "/Game/AV/Animations/Retarget/SK_AV_Base_Skeleton",
+    "retarget_folder": "/Game/AV/Animations/Retarget",
+    "ik_rig_source": "IK_AV_Base",
+    "ik_rig_target": "IK_AV_Mannequin",
+    "retargeter": "RTG_AV_BaseToMannequin"
+  },
+
+  "pose_search": {
+    "folder": "/Game/AV/Animations/PoseSearch",
+    "schema": "PSS_AV_Default",
+    "database_prefix": "PSD_",
+    "sample_rate": 30,
+    "mirror_data_table": "",
+    "disable_reselection_for_non_looping": false
+  },
+
+  "test_car": {
+    "fbx": "Art/Export/Vehicles/SK_AV_TestCar.fbx",
+    "destination": "/Game/AV/Vehicles/TestCar",
+    "name": "SK_AV_TestCar",
+    "create_physics_asset": true,
+    "import_morph_targets": true
+  }
+}

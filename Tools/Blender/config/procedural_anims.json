@@ -1,0 +1,239 @@
+{
+  "_comment": [
+    "Definiciones de animaciones procedurales (generate_procedural.py).",
+    "id = columna Name del catalogo de P15 (AnimCatalog.csv); category = EAVAnimCategory.",
+    "Poses: 'rot' = Euler XYZ local en grados (X+ flexiona hacia adelante/cierra dedos, Y+ gira a la izquierda, Z+ inclina a la derecha en columna/cabeza).",
+    "       'aim' = direccion del hueso en espacio del personaje [afuera, adelante, arriba] relativo al lado (_l afuera=izquierda, _r afuera=derecha; sin lado: [izquierda, adelante, arriba]).",
+    "       'z' de aim = hacia donde mira el frente del hueso (mismo espacio). 'mirror': true copia _l a _r espejado si _r no esta definido.",
+    "Locomocion: speed (m/s) + cadence (pasos/min) o stride_length (m, un ciclo = 2 pasos). Con los tres, manda speed+cadence.",
+    "enabled: false = no se genera por defecto (solo con --only). extends: hereda otra definicion. root_motion true = el root avanza (Motion Matching)."
+  ],
+  "defaults": {
+    "fps": 30
+  },
+  "poses": {
+    "relaxed_hands": {
+      "mirror": true,
+      "rot": {
+        "hand_l": [0, 0, 4],
+        "thumb_01_l": [10, 0, 0], "thumb_02_l": [10, 0, 0], "thumb_03_l": [8, 0, 0],
+        "index_01_l": [12, 0, 0], "index_02_l": [16, 0, 0], "index_03_l": [10, 0, 0],
+        "middle_01_l": [15, 0, 0], "middle_02_l": [18, 0, 0], "middle_03_l": [12, 0, 0],
+        "ring_01_l": [18, 0, 0], "ring_02_l": [20, 0, 0], "ring_03_l": [12, 0, 0],
+        "pinky_01_l": [20, 0, 0], "pinky_02_l": [22, 0, 0], "pinky_03_l": [14, 0, 0]
+      }
+    },
+    "fist_hands": {
+      "mirror": true,
+      "rot": {
+        "thumb_01_l": [25, 0, 0], "thumb_02_l": [35, 0, 0], "thumb_03_l": [30, 0, 0],
+        "index_01_l": [70, 0, 0], "index_02_l": [90, 0, 0], "index_03_l": [50, 0, 0],
+        "middle_01_l": [75, 0, 0], "middle_02_l": [90, 0, 0], "middle_03_l": [50, 0, 0],
+        "ring_01_l": [75, 0, 0], "ring_02_l": [90, 0, 0], "ring_03_l": [50, 0, 0],
+        "pinky_01_l": [75, 0, 0], "pinky_02_l": [90, 0, 0], "pinky_03_l": [50, 0, 0]
+      }
+    },
+    "idle_base": {
+      "mirror": true,
+      "pelvis_offset": [0, 0, -0.012],
+      "aim": {
+        "upperarm_l": {"dir": [0.17, 0.03, -1.0], "z": [0, 1, 0]},
+        "lowerarm_l": {"dir": [0.1, 0.2, -1.0], "z": [0, 1, 0]}
+      },
+      "rot": {
+        "spine_01": [-1, 0, 0], "spine_03": [1, 0, 0], "neck_01": [2, 0, 0], "head": [-2, 0, 0]
+      },
+      "include": ["relaxed_hands"]
+    },
+    "wave_up": {
+      "aim": {
+        "upperarm_r": {"dir": [0.85, 0.15, 0.5], "z": [0, 1, 0]},
+        "lowerarm_r": {"dir": [0.12, 0.2, 1.0], "z": [0, 1, 0]}
+      },
+      "rot": {
+        "clavicle_r": [0, 0, -8],
+        "hand_r": [-10, 80, 0],
+        "index_01_r": [3, 0, 0], "index_02_r": [3, 0, 0], "index_03_r": [2, 0, 0],
+        "middle_01_r": [3, 0, 0], "middle_02_r": [3, 0, 0], "middle_03_r": [2, 0, 0],
+        "ring_01_r": [4, 0, 0], "ring_02_r": [4, 0, 0], "ring_03_r": [3, 0, 0],
+        "pinky_01_r": [5, 0, 0], "pinky_02_r": [5, 0, 0], "pinky_03_r": [3, 0, 0],
+        "spine_04": [0, 0, 2], "head": [-3, 0, -4]
+      }
+    },
+    "point_forward": {
+      "aim": {
+        "upperarm_r": {"dir": [0.22, 1.0, 0.18], "z": [-1, 0, 0]},
+        "lowerarm_r": {"dir": [0.12, 1.0, 0.16], "z": [-1, 0, 0]}
+      },
+      "rot": {
+        "clavicle_r": [6, 0, 0],
+        "hand_r": [0, 0, 0],
+        "index_01_r": [0, 0, 0], "index_02_r": [0, 0, 0], "index_03_r": [0, 0, 0],
+        "middle_01_r": [80, 0, 0], "middle_02_r": [95, 0, 0], "middle_03_r": [55, 0, 0],
+        "ring_01_r": [85, 0, 0], "ring_02_r": [95, 0, 0], "ring_03_r": [55, 0, 0],
+        "pinky_01_r": [85, 0, 0], "pinky_02_r": [95, 0, 0], "pinky_03_r": [55, 0, 0],
+        "thumb_01_r": [20, 0, 0], "thumb_02_r": [35, 0, 0], "thumb_03_r": [30, 0, 0],
+        "spine_04": [0, -3, 0], "spine_05": [0, -3, 0], "head": [0, -6, 0]
+      }
+    },
+    "shrug": {
+      "mirror": true,
+      "aim": {
+        "upperarm_l": {"dir": [0.35, 0.3, -0.9], "z": [0, 1, 0]},
+        "lowerarm_l": {"dir": [0.6, 0.8, 0.05], "z": [0.8, -0.55, 0.0]}
+      },
+      "rot": {
+        "clavicle_l": [0, 0, 14],
+        "hand_l": [-15, 0, 0],
+        "index_01_l": [4, 0, 0], "index_02_l": [5, 0, 0], "middle_01_l": [5, 0, 0], "middle_02_l": [6, 0, 0],
+        "ring_01_l": [6, 0, 0], "ring_02_l": [7, 0, 0], "pinky_01_l": [7, 0, 0], "pinky_02_l": [8, 0, 0],
+        "neck_01": [-4, 0, 0], "head": [-4, 0, 7], "spine_05": [-2, 0, 0]
+      }
+    },
+    "phone_hold": {
+      "aim": {
+        "upperarm_r": {"dir": [0.15, 0.3, -0.95], "z": [0, 1, 0]},
+        "lowerarm_r": {"dir": [-0.45, 0.8, 0.4], "z": [0.8, 0.45, 0.0]}
+      },
+      "rot": {
+        "hand_r": [-15, 0, 0],
+        "thumb_01_r": [5, 0, 0], "thumb_02_r": [15, 0, 0], "thumb_03_r": [10, 0, 0],
+        "index_01_r": [35, 0, 0], "index_02_r": [40, 0, 0], "index_03_r": [20, 0, 0],
+        "middle_01_r": [40, 0, 0], "middle_02_r": [45, 0, 0], "middle_03_r": [20, 0, 0],
+        "ring_01_r": [45, 0, 0], "ring_02_r": [45, 0, 0], "ring_03_r": [20, 0, 0],
+        "pinky_01_r": [50, 0, 0], "pinky_02_r": [45, 0, 0], "pinky_03_r": [20, 0, 0],
+        "spine_05": [4, 0, 0], "neck_01": [10, 0, 0], "neck_02": [8, 0, 0], "head": [22, 0, 0]
+      }
+    }
+  },
+  "animations": [
+    {
+      "id": "A_Loco_Idle", "category": "Locomotion", "type": "gesture",
+      "loop": true, "root_motion": true, "duration_frames": 108,
+      "base_pose": ["idle_base"],
+      "keys": [{"frame": 0}],
+      "oscillations": [
+        {"bone": "spine_03", "axis": "X", "amplitude_deg": 1.2, "period_frames": 108},
+        {"bone": "spine_05", "axis": "X", "amplitude_deg": -0.8, "period_frames": 108},
+        {"bone": "clavicle_l", "axis": "Z", "amplitude_deg": 1.0, "period_frames": 108},
+        {"bone": "clavicle_r", "axis": "Z", "amplitude_deg": -1.0, "period_frames": 108},
+        {"bone": "head", "axis": "Y", "amplitude_deg": 1.5, "period_frames": 54}
+      ]
+    },
+    {
+      "id": "A_Loco_Walk_Fwd_InPlace", "category": "Locomotion", "type": "locomotion", "enabled": false,
+      "loop": true, "root_motion": false,
+      "speed": 1.45, "cadence": 108, "duty_factor": 0.62,
+      "foot_lift": 0.09, "heel_strike_deg": 18, "toe_off_deg": 28, "toe_out_deg": 5,
+      "step_width": 0.0, "crouch": 0.025, "pelvis_bob": 0.018, "bob_offset": 0.0,
+      "pelvis_sway": 0.022, "pelvis_yaw_deg": 5, "pelvis_roll_deg": 3, "lean_forward_deg": 3,
+      "spine_counter_ratio": 1.4, "head_stabilize": 0.8,
+      "arm_swing_deg": 22, "arm_out_deg": 8, "elbow_base_deg": 14, "elbow_swing_deg": 12,
+      "hand_pose": "relaxed_hands"
+    },
+    {
+      "id": "A_Loco_Jog_Fwd_InPlace", "category": "Locomotion", "type": "locomotion", "enabled": false,
+      "loop": true, "root_motion": false,
+      "speed": 3.2, "cadence": 162, "duty_factor": 0.36,
+      "foot_lift": 0.16, "heel_strike_deg": 10, "toe_off_deg": 35, "toe_out_deg": 4,
+      "step_width": -0.025, "crouch": 0.05, "pelvis_bob": 0.035, "bob_offset": 0.18,
+      "pelvis_sway": 0.012, "pelvis_yaw_deg": 8, "pelvis_roll_deg": 3, "lean_forward_deg": 7,
+      "spine_counter_ratio": 1.5, "head_stabilize": 0.85,
+      "arm_swing_deg": 38, "arm_out_deg": 12, "elbow_base_deg": 80, "elbow_swing_deg": 18,
+      "hand_pose": "relaxed_hands"
+    },
+    {
+      "id": "A_Loco_Sprint_Fwd_InPlace", "category": "Locomotion", "type": "locomotion", "enabled": false,
+      "loop": true, "root_motion": false,
+      "speed": 6.5, "cadence": 192, "duty_factor": 0.24,
+      "foot_lift": 0.26, "heel_strike_deg": 2, "toe_off_deg": 45, "toe_out_deg": 3,
+      "step_width": -0.04, "crouch": 0.06, "pelvis_bob": 0.04, "bob_offset": 0.12,
+      "pelvis_sway": 0.008, "pelvis_yaw_deg": 10, "pelvis_roll_deg": 2, "lean_forward_deg": 12,
+      "spine_counter_ratio": 1.6, "head_stabilize": 0.85,
+      "arm_swing_deg": 58, "arm_out_deg": 10, "elbow_base_deg": 88, "elbow_swing_deg": 22,
+      "hand_pose": "fist_hands"
+    },
+    {
+      "id": "A_Loco_Walk_Fwd", "category": "Locomotion", "type": "locomotion", "extends": "A_Loco_Walk_Fwd_InPlace", "enabled": true,
+      "root_motion": true
+    },
+    {
+      "id": "A_Loco_Jog_Fwd", "category": "Locomotion", "type": "locomotion", "extends": "A_Loco_Jog_Fwd_InPlace", "enabled": true,
+      "root_motion": true
+    },
+    {
+      "id": "A_Loco_Sprint_Fwd", "category": "Locomotion", "type": "locomotion", "extends": "A_Loco_Sprint_Fwd_InPlace", "enabled": true,
+      "root_motion": true
+    },
+    {
+      "id": "A_Social_Wave", "category": "Social", "type": "gesture",
+      "loop": false, "root_motion": false, "duration_frames": 72,
+      "base_pose": ["idle_base"],
+      "keys": [
+        {"frame": 0},
+        {"frame": 12, "pose": ["wave_up"]},
+        {"frame": 56, "pose": ["wave_up"]},
+        {"frame": 71}
+      ],
+      "oscillations": [
+        {"bone": "lowerarm_r", "axis": "Z", "amplitude_deg": 20, "frequency_hz": 2.2, "start": 12, "end": 56, "fade_frames": 5},
+        {"bone": "hand_r", "axis": "Z", "amplitude_deg": 8, "frequency_hz": 2.2, "phase": 0.25, "start": 12, "end": 56, "fade_frames": 5}
+      ]
+    },
+    {
+      "id": "A_Social_Point", "category": "Social", "type": "gesture",
+      "loop": false, "root_motion": false, "duration_frames": 60,
+      "base_pose": ["idle_base"],
+      "keys": [
+        {"frame": 0},
+        {"frame": 14, "pose": ["point_forward"]},
+        {"frame": 44, "pose": ["point_forward"]},
+        {"frame": 59}
+      ],
+      "oscillations": [
+        {"bone": "upperarm_r", "axis": "X", "amplitude_deg": 2.5, "frequency_hz": 1.5, "start": 14, "end": 44, "fade_frames": 4}
+      ]
+    },
+    {
+      "id": "A_Social_Shrug", "category": "Social", "type": "gesture",
+      "loop": false, "root_motion": false, "duration_frames": 48,
+      "base_pose": ["idle_base"],
+      "keys": [
+        {"frame": 0},
+        {"frame": 12, "pose": ["shrug"]},
+        {"frame": 28, "pose": ["shrug"]},
+        {"frame": 47}
+      ]
+    },
+    {
+      "id": "A_Phone_Text_Idle", "category": "Phone", "type": "gesture",
+      "loop": true, "root_motion": false, "duration_frames": 90,
+      "base_pose": ["idle_base", "phone_hold"],
+      "keys": [{"frame": 0}],
+      "oscillations": [
+        {"bone": "thumb_02_r", "axis": "X", "amplitude_deg": 10, "period_frames": 30},
+        {"bone": "thumb_03_r", "axis": "X", "amplitude_deg": 8, "period_frames": 30},
+        {"bone": "head", "axis": "Y", "amplitude_deg": 2.0, "period_frames": 90},
+        {"bone": "spine_03", "axis": "X", "amplitude_deg": 1.0, "period_frames": 90}
+      ]
+    },
+    {
+      "id": "A_Phone_Take_Out", "category": "Phone", "type": "gesture",
+      "loop": false, "root_motion": false, "duration_frames": 24,
+      "base_pose": ["idle_base"],
+      "keys": [
+        {"frame": 0},
+        {"frame": 23, "pose": ["phone_hold"]}
+      ]
+    },
+    {
+      "id": "A_Phone_Put_Away", "category": "Phone", "type": "gesture",
+      "loop": false, "root_motion": false, "duration_frames": 24,
+      "base_pose": ["idle_base"],
+      "keys": [
+        {"frame": 0, "pose": ["phone_hold"]},
+        {"frame": 23}
+      ]
+    }
+  ]
+}
