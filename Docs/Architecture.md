@@ -9,9 +9,10 @@ manda el header del motor: adapta la implementacion, pero NO cambies las firmas 
 (nombres de clases, funciones publicas y tipos que otros paquetes usan). Si es imposible cumplir una firma,
 dejala declarada con una implementacion minima y explica el problema en tu reporte.
 
-- Motor: UE 5.8 binario en `D:\Epic Games\UE_5.8`. Headers: `Engine\Source\**` y `Engine\Plugins\**\Source`.
-- Proyecto: `D:\UnrealProjects\AmericanVice` (modulo de juego original `AmericanVice`, plantilla Third Person; NO se toca).
-- Compilar (solo el arquitecto/integrador): `& "D:\Epic Games\UE_5.8\Engine\Build\BatchFiles\Build.bat" AmericanViceEditor Win64 Development "-Project=D:\UnrealProjects\AmericanVice\AmericanVice.uproject" -WaitMutex -NoHotReloadFromIDE`
+- Motor: UE 5.8 binario en `C:\Users\FedePC\Epic Games\UE_5.8` (PC original: `D:\Epic Games\UE_5.8`). Headers: `Engine\Source\**` y `Engine\Plugins\**\Source`.
+- Proyecto: `E:\programacion\American-Vice-main\American-Vice-main` (PC original: `D:\UnrealProjects\AmericanVice`) (modulo de juego original `AmericanVice`, plantilla Third Person; NO se toca).
+- Compilador: Visual Studio Build Tools 2022 en `E:\VisualStudio\BuildTools2022` (MSVC 14.44, Windows SDK 10.0.22621).
+- Compilar (solo el arquitecto/integrador): `& "C:\Users\FedePC\Epic Games\UE_5.8\Engine\Build\BatchFiles\Build.bat" AmericanViceEditor Win64 Development "-Project=E:\programacion\American-Vice-main\American-Vice-main\AmericanVice.uproject" -WaitMutex -NoHotReloadFromIDE`
 - PC objetivo modesta (Ryzen 5 5600G, GPU integrada, 16 GB): todo sistema con limites configurables y ticks baratos.
 
 ---------------------------------------------------------------------------------------------------

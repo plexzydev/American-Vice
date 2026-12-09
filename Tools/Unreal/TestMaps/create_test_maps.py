@@ -174,7 +174,11 @@ class AssetCache(object):
         base = unreal.load_object(None, BASE_MATERIAL)
         factory = unreal.MaterialInstanceConstantFactoryNew()
         if base:
-            factory.set_editor_property("initial_parent", base)
+            # UE 5.8 ya no expone initial_parent a Python; el padre se pone abajo con set_material_instance_parent
+            try:
+                factory.set_editor_property("initial_parent", base)
+            except Exception:
+                pass
         mi, created = self._load_or_create(name, MATERIALS_ROOT, unreal.MaterialInstanceConstant, factory)
         if (created or self.reset_materials) and base:
             unreal.MaterialEditingLibrary.set_material_instance_parent(mi, base)
