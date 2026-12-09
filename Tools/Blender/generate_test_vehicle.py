@@ -195,8 +195,10 @@ def build_vehicle(cfg):
     bpy.context.scene.collection.objects.link(ob)
 
     pivots = {
-        "root": (Vector((0, 0, 0)), Vector((0.5, 0, 0))),
-        "body": (Vector((0, 0, (zb + zt) * 0.5)), Vector((0.5, 0, (zb + zt) * 0.5))),
+        # root, body y ruedas apuntan a +Y: con primary_bone_axis Y quedan sin rotacion en UE.
+        # Chaos toma la orientacion de cada rueda de su hueso; girado 90 grados, el auto avanzaba de costado.
+        "root": (Vector((0, 0, 0)), Vector((0, 0.5, 0))),
+        "body": (Vector((0, 0, (zb + zt) * 0.5)), Vector((0, 0.5, (zb + zt) * 0.5))),
         "hood": (Vector((hood_x0, 0, zt + pt)), Vector((hood_x0 + 0.3, 0, zt + pt))),
         "trunk": (Vector((trunk_x1, 0, zt + pt)), Vector((trunk_x1 - 0.3, 0, zt + pt))),
         "door_fl": (Vector((cfg["door_front"], hy + dt * 0.5, (cfg["door_bottom"] + cfg["door_top"]) * 0.5)),
@@ -208,8 +210,7 @@ def build_vehicle(cfg):
         "steering_wheel": (sw_pos, sw_pos + (tilt.to_3x3() @ Vector((0, 0, -0.15)))),
     }
     for name, c in wheels.items():
-        out = 1.0 if c.y > 0 else -1.0
-        pivots[name] = (c.copy(), c + Vector((0, 0.15 * out, 0)))
+        pivots[name] = (c.copy(), c + Vector((0, 0.15, 0)))
     for name, c in seats.items():
         pivots[name] = (c.copy(), c + Vector((0, 0, 0.3)))
     parents = {"body": "root", "wheel_fl": "root", "wheel_fr": "root", "wheel_rl": "root", "wheel_rr": "root"}
@@ -304,6 +305,24 @@ def add_damage_keys(ob, mb, cfg):
     make("dmg_roof", roof)
 
 
+def convert_to_centimeters(arm, ob):
+    """Pasa la escena a cm (unidad 0.01, objetos x100 con la escala aplicada) antes de exportar.
+
+    Con la escena en metros, el FBX lleva la conversion m->cm como escala 100 en el hueso raiz y Unreal la conserva:
+    Chaos Vehicles la arrastra a la suspension y el auto no anda. En cm el raiz llega a UE con escala 1.
+    """
+    scene = bpy.context.scene
+    scene.unit_settings.scale_length = 0.01
+    av.ensure_object_mode()
+    av.select_only([arm, ob], active=arm)
+    for obj in (arm, ob):
+        if obj.parent is None:
+            obj.scale = obj.scale * 100.0
+            obj.location = obj.location * 100.0
+    bpy.context.view_layer.update()
+    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+
+
 def main():
     parser = av.new_arg_parser("Genera el auto de prueba SK_AV_TestCar y lo exporta a FBX.")
     parser.add_argument("--config", default="test_vehicle.json")
@@ -328,6 +347,7 @@ def main():
     settings = bx.load_export_settings(args.settings)
     path = os.path.join(export_root, av.VEHICLE_FBX_REL)
     os.makedirs(os.path.dirname(path), exist_ok=True)
+    convert_to_centimeters(arm, ob)
     av.select_only([arm, ob], active=arm)
     res = bpy.ops.export_scene.fbx(filepath=path, use_selection=True, **bx.fbx_options(settings, "vehicle"))
     if 'FINISHED' not in res:

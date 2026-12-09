@@ -19,6 +19,7 @@
 #include "ActiveRagdoll/AVActiveRagdollComponent.h"
 #include "Recovery/AVRagdollRecoveryComponent.h"
 #include "Base/AVVehicleBase.h"
+#include "VehicleDamage/AVVehicleDamageComponent.h"
 #include "AVVehicleTypes.h"
 #include "AVCoreTypes.h"
 #include "Engine/World.h"
@@ -327,6 +328,8 @@ void FAVWorldSpec::Define()
 			FAVTestHelpers::DriveVehicle(Vehicle, 0.f, 0.f, 0.f);
 			TickFor(2.f);
 			FAVVehicleTelemetry Telemetry = Vehicle->GetTelemetry();
+			AddInfo(FString::Printf(TEXT("Asentado en %s rot %s, %d/%d ruedas en el piso."), *Vehicle->GetActorLocation().ToCompactString(),
+				*Vehicle->GetActorRotation().ToCompactString(), Telemetry.NumWheelsOnGround, Telemetry.NumWheels));
 			TestFalse(TEXT("No volcado al asentarse"), Telemetry.bIsUpsideDown);
 			TestEqual(TEXT("Todas las ruedas en el piso"), Telemetry.NumWheelsOnGround, Telemetry.NumWheels);
 			TestTrue(FString::Printf(TEXT("Quieto (%.2f km/h)"), Telemetry.SpeedKmh), Telemetry.SpeedKmh < 1.f);
@@ -339,6 +342,12 @@ void FAVWorldSpec::Define()
 				return Vehicle->GetTelemetry().SpeedKmh >= 40.f;
 			});
 			Telemetry = Vehicle->GetTelemetry();
+			AddInfo(FString::Printf(TEXT("Rumbo inicial %.1f, final %.1f, posicion %s."), StartYaw, Vehicle->GetActorRotation().Yaw,
+				*Vehicle->GetActorLocation().ToCompactString()));
+			AddInfo(FString::Printf(TEXT("Tras acelerar: %.1f km/h, %.0f rpm, marcha %d, acelerador aplicado %.2f (freno %.2f), %d/%d ruedas, patina=%d, vida %.2f, potencia x%.2f."),
+				Telemetry.SpeedKmh, Telemetry.EngineRPM, Telemetry.Gear, Telemetry.AppliedInput.Throttle, Telemetry.AppliedInput.Brake,
+				Telemetry.NumWheelsOnGround, Telemetry.NumWheels, Telemetry.bAnyWheelSkidding ? 1 : 0, Telemetry.HealthNormalized,
+				Vehicle->GetDamageComponent() ? Vehicle->GetDamageComponent()->GetEnginePowerMultiplier() : -1.f));
 			TestTrue(FString::Printf(TEXT("Acelera a 40 km/h (llego a %.1f)"), Telemetry.SpeedKmh), bReached);
 
 			// Frenar a fondo.

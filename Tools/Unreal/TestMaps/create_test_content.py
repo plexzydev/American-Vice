@@ -49,6 +49,13 @@ SEATS = [
     ("Driver", "DRIVER", 0, "seat_fl"),
     ("Passenger", "PASSENGER", 1, "seat_fr"),
 ]
+# Chasis fisico (UN cuerpo, caja) en el hueso raiz: cm, en espacio de la malla (X adelante, Z arriba, piso en Z=0);
+# la funcion C++ lo pasa al espacio del hueso (la raiz viene rotada yaw 90 desde Blender).
+# Cubre la carroceria desde body_bottom (0.30 m) hasta el techo (1.42 m) de Tools/Blender/config/test_vehicle.json;
+# las ruedas quedan afuera (Chaos las resuelve con raycasts).
+CHASSIS_BONE = "root"
+CHASSIS_BOX_CENTER = (0.0, 0.0, 86.0)
+CHASSIS_BOX_EXTENT = (215.0, 88.0, 56.0)
 DEFINITION_VALUES = {
     "mass": 1300.0,
     "max_speed_kmh": 180.0,
@@ -211,6 +218,20 @@ def main(argv=None):
              "Generarlo con Tools/Blender/generate_test_vehicle.py e importarlo con Tools/Unreal/Import." % SKELETAL_MESH)
         return 0
     mesh = asset_subsystem.load_asset(SKELETAL_MESH)
+
+    # El PhysicsAsset que crea el importador es un ragdoll de varios cuerpos unidos por constraints (puertas, capot,
+    # ruedas...): Chaos Vehicles necesita un solo cuerpo rigido. Se rehace como un solo chasis.
+    if hasattr(unreal, "AVTestContentLibrary"):
+        if unreal.AVTestContentLibrary.build_vehicle_chassis_physics(
+                mesh, CHASSIS_BONE, unreal.Vector(*CHASSIS_BOX_CENTER), unreal.Vector(*CHASSIS_BOX_EXTENT)):
+            physics_asset = mesh.get_editor_property("physics_asset")
+            asset_subsystem.save_loaded_asset(physics_asset, False)
+            asset_subsystem.save_loaded_asset(mesh, False)
+            log("Chasis fisico rehecho en %s" % physics_asset.get_path_name())
+        else:
+            warn("No se pudo rehacer el chasis fisico (ver LogAVTests).")
+    else:
+        warn("unreal.AVTestContentLibrary no existe (AVTesting compilado?): el chasis fisico queda como lo importo el FBX.")
 
     try:
         definition = get_or_create_definition(asset_subsystem, asset_tools, args.reset)
